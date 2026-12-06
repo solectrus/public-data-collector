@@ -78,7 +78,7 @@ GEM
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
     vcr (6.4.1)
-    webmock (4.1.0)
+    webmock (4.3.0)
       addressable (>= 2.8.0)
       crack (>= 0.4.6)
       hashdiff (>= 0.4.0, < 2.0.0)
@@ -148,7 +148,7 @@ CHECKSUMS
   unicode-display_width (3.3.0) sha256=4b7aa66a4b11db50f6f7e98411215cd0dd10eaecb665d36eec5bcacb3fa0b613
   unicode-emoji (4.3.0) sha256=11c02fa73290378c066bb0562cd4c87d8e1b706fbbe0059ca12746a4244de8ce
   vcr (6.4.1) sha256=74870fc87d1bdf1f24e847f57977ac9a5e55cde681f56f1172c7c82dc9f006aa
-  webmock (4.1.0) sha256=55f6412b1404a48338a34636cfe8fe384f6bad946d3aac57c1d67c3035fac04e
+  webmock (4.3.0) sha256=15c36d78ed5dd9d570a469c1e25abc4c4f992f7838edf8119fe09a98502b9b2e
 
 BUNDLED WITH
   4.1.1
