@@ -21,15 +21,15 @@ http_interactions:
       message: OK
     headers:
       Content-Type:
-      - text/html; charset=UTF-8
+      - text/html; charset=utf-8
       Content-Length:
-      - '103265'
+      - '111734'
       Connection:
       - keep-alive
       Date:
-      - Wed, 23 Sep 2026 04:44:31 GMT
+      - Mon, 07 Dec 2026 11:58:22 GMT
       X-Age:
-      - '49843'
+      - '1934'
       Content-Language:
       - en
       X-Content-Type-Options:
@@ -41,7 +41,7 @@ http_interactions:
       Accept-Ranges:
       - bytes
       X-Fpfis:
-      - 21167915 20961992
+      - 16585063 19769678
       Strict-Transport-Security:
       - max-age=31536000; includeSubDomains; preload;
       Cache-Control:
@@ -49,13 +49,15 @@ http_interactions:
       Vary:
       - Accept-Encoding
       X-Cache:
-      - Miss from cloudfront
+      - Hit from cloudfront
       Via:
-      - 1.1 6a8b4e42a027cbd05cd98334ae57a3ac.cloudfront.net (CloudFront)
+      - 1.1 5b9a6276a0cfe21df57da85d975de2dc.cloudfront.net (CloudFront)
       X-Amz-Cf-Pop:
-      - FRA60-P14
+      - DUS51-P1
       X-Amz-Cf-Id:
-      - sFmaLJlWGSuesZ-hQXT7rrXFNEDhTlIBfEB8UDpibPIXgSmT2ZaOxA==
+      - 3V2ulMnkgZ2LL21kWnVhL7UY6I8BVQud_PpQTbV10oAkff_6tOqhCQ==
+      Age:
+      - '272'
     body:
       encoding: UTF-8
       string: "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n
@@ -134,19 +136,20 @@ http_interactions:
         \"GovernmentOrganization\",\n                    \"name\": \"Publications
         Office of the European Union\",\n                    \"url\": \"http:\\/\\/publications.europa.eu\\/resource\\/authority\\/corporate-body\\/PUBL\"\n
         \               }\n            },\n            \"@id\": \"http:\\/\\/publications.europa.eu\\/resource\\/authority\\/corporate-body\\/DG17\"\n
-        \       }\n    ]\n}</script>\n<link rel=\"icon\" href=\"/themes/contrib/oe_theme/images/favicons/ec/favicon.ico\"
-        type=\"image/vnd.microsoft.icon\" />\n<link rel=\"alternate\" hreflang=\"en\"
-        href=\"https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en\"
+        \       }\n    ],\n    \"datePublished\": \"2025-02-18T14:59:02+01:00\",\n
+        \   \"dateModified\": \"2025-11-24T10:20:09+01:00\"\n}</script>\n<link rel=\"icon\"
+        href=\"/themes/contrib/oe_theme/images/favicons/ec/favicon.ico\" type=\"image/vnd.microsoft.icon\"
+        />\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en\"
         />\n<link rel=\"icon\" href=\"/themes/contrib/oe_theme/images/favicons/ec/favicon.svg\"
         type=\"image/svg+xml\" />\n<link rel=\"apple-touch-icon\" href=\"/themes/contrib/oe_theme/images/favicons/ec/favicon.png\"
         />\n\n    <title>Weekly Oil Bulletin</title>\n    <link rel=\"stylesheet\"
-        media=\"all\" href=\"/sites/default/files/css/css_SAcmhjbHoFXJgwqUovJl5izJQEl6U9L2sA2JTo8Zimc.css?delta=0&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
-        />\n<link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_66s3LJJiizfJ7ipBYcAAOSKrYccOX3q8LkiHxK2kEBA.css?delta=1&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
-        />\n<link rel=\"stylesheet\" media=\"print\" href=\"/sites/default/files/css/css_o59uAC1LVBkQVdR0VBDZsFv7rtKo9Y8GUXstjVSYboc.css?delta=2&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
-        />\n<link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_G8vP2z52HOg1vymzSXfC1iRnhnIqL-gANGhg8pd-2uc.css?delta=3&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
-        />\n<link rel=\"stylesheet\" media=\"print\" href=\"/sites/default/files/css/css_ImUyktz8L_SlplmvtxyzZ3R6cdCR-JpHBI4AHYKFIFE.css?delta=4&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
-        />\n<link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_2hLj7cQq_Q1NBiiKLNVlKGiRLZtezSiHUe6jTrW0i8o.css?delta=5&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
-        />\n<link rel=\"stylesheet\" media=\"print\" href=\"/sites/default/files/css/css_s4N06TBKRRenXbs5k2GodtS27CbAwjPij-JhONIWsH4.css?delta=6&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
+        media=\"all\" href=\"/sites/default/files/css/css_oZxZbezEZLdojuIS0yOZZ9oM11PsHHl9DUfRx795Evs.css?delta=0&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
+        />\n<link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_fObz4DTetIl-O545BrDqCmWImYYzSL0669Tnj1Kcpa8.css?delta=1&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
+        />\n<link rel=\"stylesheet\" media=\"print\" href=\"/sites/default/files/css/css_SDRrSt_wjI8Vl1plzrxj1V2q6gzk_75O-6IP-w02Mus.css?delta=2&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
+        />\n<link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_NAun_ILSO9FXragsuff0Q1g7FgYY0bnc3aPQQJ3zOho.css?delta=3&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
+        />\n<link rel=\"stylesheet\" media=\"print\" href=\"/sites/default/files/css/css_g-1RlnfxKEv7B4VTcZlJw4349RCdBn6E0PQplNQ1STw.css?delta=4&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
+        />\n<link rel=\"stylesheet\" media=\"all\" href=\"/sites/default/files/css/css_P76JVQIJWZcYergAwcjBxLS-ILBVfrK_8TSbjAwshWU.css?delta=5&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
+        />\n<link rel=\"stylesheet\" media=\"print\" href=\"/sites/default/files/css/css_UlFGH5TnbzNMlYIFD0F1buYteLQZZCHyUK4-l5t_SSM.css?delta=6&amp;language=en&amp;theme=ewcms_theme&amp;include=eJxFyUEKwCAMBMAPCXlSUFkwYIyYheLvS0-9zGXwdE_BpzJi0nYJKAcc0sN3LCzqtHbquYr-7z62WPIm4dJq4gWS5B4w\"
         />\n\n    \n  </head>\n  <body data-ecl-auto-init=\"Tooltip\" class=\"language-en
         ecl-typography path-node page-node-type-oe-page\">\n          <a\n  href=\"#main-content\"\n
         \ class=\"ecl-link ecl-link--primary ecl-skip-link\"\n   id=\"skip-id\"\n>Skip
@@ -160,18 +163,18 @@ http_interactions:
         \                   <a\n    class=\"ecl-link ecl-link--standalone ecl-site-header__logo-link\"\n
         \   href=\"https://commission.europa.eu/index_en\"\n    aria-label=\"Home
         - European Commission\"\n    data-aria-label-en=\"Home - European Commission\"\n
-        \ >\n                                <picture\n  class=\"ecl-picture ecl-site-header__picture\"\n
-        \  title=\"European&#x20;Commission\"\n><source \n                  srcset=\"/themes/contrib/oe_theme/dist/ec/images/logo/positive/logo-ec--en.svg\"\n
-        \                         media=\"(min-width: 996px)\"\n                      ><img
-        \n              class=\"ecl-site-header__logo-image ecl-site-header__logo-image--l\"\n
+        \ >\n                                <picture\n  class=\"ecl-picture ecl-site-header__picture\"
+        title=\"European&#x20;Commission\"\n><source\n                  srcset=\"/themes/contrib/oe_theme/dist/ec/images/logo/positive/logo-ec--en.svg\"\n
+        \                         media=\"(min-width: 996px)\"\n                      ><img\n
+        \             class=\"ecl-site-header__logo-image ecl-site-header__logo-image--l\"\n
         \             src=\"/themes/contrib/oe_theme/dist/ec/images/logo/logo-ec--mute.svg\"\n
         \             alt=\"European Commission logo\"\n          ></picture>  </a>\n\n\n
         \             <div class=\"ecl-site-header__action\">\n                  <div
-        class=\"ecl-site-header__language\"><a\n    class=\"ecl-button ecl-button--tertiary
-        ecl-button--neutral ecl-site-header__language-selector\"\n    href=\"https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en\"\n
-        \   data-ecl-language-selector\n    role=\"button\"\n    aria-label=\"Change
-        language, current language is English - en\"\n      aria-controls=\"language-list-overlay\"\n
-        \   ><span class=\"ecl-site-header__language-icon\"><span \n  class=\"wt-icon--global
+        class=\"ecl-site-header__language\"><a\n      class=\"ecl-button ecl-button--tertiary
+        ecl-button--neutral ecl-site-header__language-selector\"\n      href=\"https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en\"\n
+        \     data-ecl-language-selector\n      role=\"button\"\n      aria-label=\"Change
+        language, current language is English - en\"\n          aria-controls=\"language-list-overlay\"\n
+        \       ><span class=\"ecl-site-header__language-icon\"><span \n  class=\"wt-icon--global
         ecl-icon ecl-icon--m ecl-site-header__icon ecl-icon--global\"\n  aria-hidden=\"false\"\n
         \  title=\"en\" role=\"img\"></span></span>en</a><div class=\"ecl-site-header__language-container\"
         id=\"language-list-overlay\" hidden data-ecl-language-list-overlay aria-labelledby=\"ecl-site-header__language-title\"
@@ -287,20 +290,21 @@ http_interactions:
         \   aria-expanded=\"false\"\n  ><span \n  class=\"wt-icon--search ecl-icon
         ecl-icon--s ecl-site-header__icon ecl-icon--search\"\n  aria-hidden=\"true\"\n
         \  role=\"img\"></span></a>\n  <script type=\"application/json\">{\"service\":\"search\",\"version\":\"2.0\",\"form\":\".ecl-search-form\",\"filters\":{\"scope\":{\"sites\":[{\"selected\":true,\"name\":\"Energy\",\"id\":[\"comm-ewcms-energy\"]}]}}}</script>\n<form\n
-        \ class=\"ecl-search-form ecl-site-header__search\"\n  role=\"search\"\n   class=\"oe-search-search-form\"
+        \ class=\"ecl-search-form ecl-site-header__search\"\n   class=\"oe-search-search-form\"
         data-drupal-selector=\"oe-search-search-form\" action=\"/data-and-analysis/weekly-oil-bulletin_en\"
         method=\"post\" id=\"oe-search-search-form\" accept-charset=\"UTF-8\" data-ecl-search-form\n><div
         class=\"ecl-form-group\"><label\n                  for=\"edit-keys\"\n            id=\"edit-keys-label\"\n
-        \         class=\"ecl-form-label ecl-search-form__label\"\n    >Search</label><input\n
-        \     id=\"edit-keys\"\n      class=\"ecl-text-input ecl-text-input--m ecl-search-form__text-input
+        \         class=\"ecl-form-label-wrapper ecl-search-form__label\"\n    ><span
+        class=\"ecl-form-label\"\n      >Search</span></label><input\n      id=\"edit-keys\"\n
+        \     class=\"ecl-text-input ecl-text-input--m ecl-search-form__text-input
         form-search ecl-search-form__text-input\"\n      name=\"keys\"\n        type=\"search\"\n
         \           \n  ></div><button\n  class=\"ecl-button ecl-button--tertiary
         ecl-search-form__button ecl-search-form__button ecl-button--icon-only\"\n
         \ type=\"submit\"\n  \n><span class=\"ecl-button__container\"><span \n  class=\"wt-icon--search
         ecl-icon ecl-icon--m ecl-button__icon ecl-icon--search\"\n  aria-hidden=\"true\"\n
         \  data-ecl-icon></span><span class=\"ecl-button__label\" data-ecl-label=\"true\">Search</span></span></button><input
-        autocomplete=\"off\" data-drupal-selector=\"form-0bytvlpyqnb2kv2lvnjgxgmgzvovoy36ga1c-c7ybei\"
-        type=\"hidden\" name=\"form_build_id\" value=\"form-0bytvlpyqnb2KV2lvNJGXGMgZvovoY36gA1C_c7yBeI\"
+        autocomplete=\"off\" data-drupal-selector=\"form-hxonvehx1gt09ovvwcpddltqeanvjr4bzozcaessw1g\"
+        type=\"hidden\" name=\"form_build_id\" value=\"form-HXOnvEHX1gt09oVvwcpddltQeanvjr4BzozCAESSW1g\"
         /><input data-drupal-selector=\"edit-oe-search-search-form\" type=\"hidden\"
         name=\"form_id\" value=\"oe_search_search_form\" /></form>\n  \n</div>\n\n\n
         \             </div>\n            </div>\n          </div>\n        </div>\n
@@ -325,8 +329,14 @@ http_interactions:
         \                 <div class=\"ecl-site-header__site-name\">Energy</div>\n
         \                     </div>\n    </div>\n      <div id=\"block-ewcms-theme-horizontal-menu\">\n
         \ \n    \n      <div style=\"height: 0\">&nbsp;</div><div class=\"ewcms-horizontal-menu\">\n\n
-        \     \n      \n      \n                    \n      \n      \n      \n                    \n
-        \     \n                  \n            \n                                  \n
+        \     \n      \n      \n                    \n      \n                  \n
+        \           \n                                  \n            \n                                  \n
+        \           \n                                  \n            \n                                  \n
+        \           \n                                  \n            \n                                  \n
+        \           \n                                  \n            \n                                  \n
+        \           \n                                  \n            \n                                  \n
+        \           \n                                  \n            \n                      \n
+        \     \n          \n      \n                  \n            \n                                  \n
         \           \n                                  \n            \n                                  \n
         \           \n                                  \n            \n                                  \n
         \           \n                                  \n            \n                      \n
@@ -374,21 +384,77 @@ http_interactions:
         ecl-button__icon ecl-icon--corner-arrow\"\n  aria-hidden=\"true\"\n   data-ecl-icon></span><span
         class=\"ecl-button__label\" data-ecl-label=\"true\">Next items</span></span></button><ul
         class=\"ecl-menu__list\" data-ecl-menu-list><li class=\"ecl-menu__item\" data-ecl-menu-item
-        id=\"ecl-menu-item-ecl-menu-1321615578-0\"><a\n  href=\"/index_en\"\n  class=\"ecl-link
+        id=\"ecl-menu-item-ecl-menu-393268704-0\"><a\n  href=\"/index_en\"\n  class=\"ecl-link
         ecl-link--standalone ecl-menu__link\"\n   data-untranslated-label=\"Home\"
-        data-active-path=\"&#x2F;\" data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-1321615578-0-link\"\n>Home</a></li><li
-        class=\"ecl-menu__item\" data-ecl-menu-item id=\"ecl-menu-item-ecl-menu-1321615578-1\"><a\n
+        data-active-path=\"&#x2F;\" data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-393268704-0-link\"\n>Home</a></li><li
+        class=\"ecl-menu__item ecl-menu__item--has-children\" data-ecl-menu-item data-ecl-has-children
+        aria-haspopup data-expanded=\"false\" id=\"ecl-menu-item-ecl-menu-393268704-1\"><a\n
         \ href=\"/topics_en\"\n  class=\"ecl-link ecl-link--standalone ecl-menu__link\"\n
         \  data-untranslated-label=\"Topics\" data-active-path=\"&#x2F;node&#x2F;6486\"
-        data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-1321615578-1-link\"\n>Topics</a></li><li
-        class=\"ecl-menu__item ecl-menu__item--has-children\" data-ecl-menu-item data-ecl-has-children
-        aria-haspopup data-expanded=\"false\" id=\"ecl-menu-item-ecl-menu-1321615578-2\"><a\n
-        \ href=\"/strategy_en\"\n  class=\"ecl-link ecl-link--standalone ecl-menu__link\"\n
-        \  data-untranslated-label=\"Strategy\" data-active-path=\"&#x2F;node&#x2F;6526\"
-        data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-1321615578-2-link\"\n>Strategy</a><button\n
+        data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-393268704-1-link\"\n>Topics</a><button\n
         \ class=\"ecl-button ecl-button--tertiary ecl-button--m ecl-button--neutral
         ecl-menu__button-caret\"\n  type=\"button\"\n   data-ecl-menu-caret aria-label=\"Access&#x20;item&#x27;s&#x20;children\"
-        aria-describedby=\"ecl-menu-item-ecl-menu-1321615578-2-link\" aria-expanded=\"false\"\n><span
+        aria-describedby=\"ecl-menu-item-ecl-menu-393268704-1-link\" aria-expanded=\"false\"\n><span
+        class=\"ecl-button__container\"><span \n  class=\"wt-icon--corner-arrow ecl-icon
+        ecl-icon--xs ecl-icon--rotate-180 ecl-button__icon ecl-icon--corner-arrow\"\n
+        \ aria-hidden=\"true\"\n   data-ecl-icon></span></span></button><div\n    class=\"ecl-menu__mega\"\n
+        \   data-ecl-menu-mega\n  ><ul class=\"ecl-menu__sublist\"><li\n        class=\"ecl-menu__subitem\"\n
+        \       data-ecl-menu-subitem\n      ><a\n  href=\"/topics/energy-efficiency_en\"\n
+        \ class=\"ecl-link ecl-link--standalone ecl-menu__sublink\"\n   data-untranslated-label=\"Energy&#x20;efficiency\"
+        data-active-path=\"&#x2F;node&#x2F;6541\"\n>Energy efficiency</a></li><li\n
+        \       class=\"ecl-menu__subitem\"\n        data-ecl-menu-subitem\n      ><a\n
+        \ href=\"/topics/renewable-energy_en\"\n  class=\"ecl-link ecl-link--standalone
+        ecl-menu__sublink\"\n   data-untranslated-label=\"Renewable&#x20;energy\"
+        data-active-path=\"&#x2F;node&#x2F;6530\"\n>Renewable energy</a></li><li\n
+        \       class=\"ecl-menu__subitem\"\n        data-ecl-menu-subitem\n      ><a\n
+        \ href=\"/topics/markets-and-consumers_en\"\n  class=\"ecl-link ecl-link--standalone
+        ecl-menu__sublink\"\n   data-untranslated-label=\"Markets&#x20;and&#x20;consumers\"
+        data-active-path=\"&#x2F;node&#x2F;6509\"\n>Markets and consumers</a></li><li\n
+        \       class=\"ecl-menu__subitem\"\n        data-ecl-menu-subitem\n      ><a\n
+        \ href=\"/topics/eus-energy-system_en\"\n  class=\"ecl-link ecl-link--standalone
+        ecl-menu__sublink\"\n   data-untranslated-label=\"EU&#x27;s&#x20;energy&#x20;system\"
+        data-active-path=\"&#x2F;node&#x2F;6504\"\n>EU&#039;s energy system</a></li><li\n
+        \       class=\"ecl-menu__subitem\"\n        data-ecl-menu-subitem\n      ><a\n
+        \ href=\"/topics/infrastructure_en\"\n  class=\"ecl-link ecl-link--standalone
+        ecl-menu__sublink\"\n   data-untranslated-label=\"Infrastructure\" data-active-path=\"&#x2F;node&#x2F;6549\"\n>Infrastructure</a></li><li\n
+        \       class=\"ecl-menu__subitem\"\n        data-ecl-menu-subitem\n      ><a\n
+        \ href=\"/topics/nuclear-energy_en\"\n  class=\"ecl-link ecl-link--standalone
+        ecl-menu__sublink\"\n   data-untranslated-label=\"Nuclear&#x20;energy\" data-active-path=\"&#x2F;node&#x2F;6493\"\n>Nuclear
+        energy</a></li><li\n        class=\"ecl-menu__subitem\"\n        data-ecl-menu-subitem\n
+        \     ><a\n  href=\"/topics/energy-security_en\"\n  class=\"ecl-link ecl-link--standalone
+        ecl-menu__sublink\"\n   data-untranslated-label=\"Energy&#x20;security\" data-active-path=\"&#x2F;node&#x2F;6506\"\n>Energy
+        security</a></li><li\n        class=\"ecl-menu__subitem\"\n        data-ecl-menu-subitem\n
+        \     ><a\n  href=\"/topics/carbon-management-and-fossil-fuels_en\"\n  class=\"ecl-link
+        ecl-link--standalone ecl-menu__sublink\"\n   data-untranslated-label=\"Carbon&#x20;management&#x20;and&#x20;fossil&#x20;fuels\"
+        data-active-path=\"&#x2F;node&#x2F;6507\"\n>Carbon management and fossil fuels</a></li><li\n
+        \       class=\"ecl-menu__subitem\"\n        data-ecl-menu-subitem\n      ><a\n
+        \ href=\"/topics/international-cooperation_en\"\n  class=\"ecl-link ecl-link--standalone
+        ecl-menu__sublink\"\n   data-untranslated-label=\"International&#x20;cooperation\"
+        data-active-path=\"&#x2F;node&#x2F;6502\"\n>International cooperation</a></li><li\n
+        \       class=\"ecl-menu__subitem\"\n        data-ecl-menu-subitem\n      ><a\n
+        \ href=\"/topics/research-and-technology_en\"\n  class=\"ecl-link ecl-link--standalone
+        ecl-menu__sublink\"\n   data-untranslated-label=\"Research&#x20;and&#x20;technology\"
+        data-active-path=\"&#x2F;node&#x2F;6505\"\n>Research and technology</a></li><li\n
+        \       class=\"ecl-menu__subitem\"\n        data-ecl-menu-subitem\n      ><a\n
+        \ href=\"/topics/clean-energy-transition-initiatives_en\"\n  class=\"ecl-link
+        ecl-link--standalone ecl-menu__sublink\"\n   data-untranslated-label=\"Clean&#x20;energy&#x20;transition&#x20;initiatives\"
+        data-active-path=\"&#x2F;node&#x2F;6508\"\n>Clean energy transition initiatives</a></li><li\n
+        \       class=\"ecl-menu__subitem\"\n        data-ecl-menu-subitem\n      ><a\n
+        \ href=\"/topics/funding-and-financing_en\"\n  class=\"ecl-link ecl-link--standalone
+        ecl-menu__sublink\"\n   data-untranslated-label=\"Funding&#x20;and&#x20;financing\"
+        data-active-path=\"&#x2F;node&#x2F;6503\"\n>Funding and financing</a></li><li
+        class=\"ecl-menu__subitem ecl-menu__see-all\"><a\n  href=\"/topics_en\"\n
+        \ class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-menu__sublink\"\n
+        \ \n><span\n      class=\"ecl-link__label\">See all</span><span \n  class=\"wt-icon--arrow-left
+        ecl-icon ecl-icon--xs ecl-icon--rotate-180 ecl-link__icon ecl-icon--arrow-left\"\n
+        \ aria-hidden=\"true\"\n  ></span></a></li></ul></div></li><li class=\"ecl-menu__item
+        ecl-menu__item--has-children\" data-ecl-menu-item data-ecl-has-children aria-haspopup
+        data-expanded=\"false\" id=\"ecl-menu-item-ecl-menu-393268704-2\"><a\n  href=\"/strategy_en\"\n
+        \ class=\"ecl-link ecl-link--standalone ecl-menu__link\"\n   data-untranslated-label=\"Strategy\"
+        data-active-path=\"&#x2F;node&#x2F;6526\" data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-393268704-2-link\"\n>Strategy</a><button\n
+        \ class=\"ecl-button ecl-button--tertiary ecl-button--m ecl-button--neutral
+        ecl-menu__button-caret\"\n  type=\"button\"\n   data-ecl-menu-caret aria-label=\"Access&#x20;item&#x27;s&#x20;children\"
+        aria-describedby=\"ecl-menu-item-ecl-menu-393268704-2-link\" aria-expanded=\"false\"\n><span
         class=\"ecl-button__container\"><span \n  class=\"wt-icon--corner-arrow ecl-icon
         ecl-icon--xs ecl-icon--rotate-180 ecl-button__icon ecl-icon--corner-arrow\"\n
         \ aria-hidden=\"true\"\n   data-ecl-icon></span></span></button><div\n    class=\"ecl-menu__mega\"\n
@@ -412,7 +478,7 @@ http_interactions:
         \ class=\"ecl-link ecl-link--standalone ecl-menu__sublink\"\n   data-untranslated-label=\"EU&#x20;competitiveness&#x20;and&#x20;energy\"
         data-active-path=\"&#x2F;node&#x2F;6431\"\n>EU competitiveness and energy</a></li><li\n
         \       class=\"ecl-menu__subitem\"\n        data-ecl-menu-subitem\n      ><a\n
-        \ href=\"https://commission.europa.eu/strategy-and-policy/priorities-2019-2024/european-green-deal/energy-and-green-deal_en\"\n
+        \ href=\"https://commission.europa.eu/strategy-and-policy/priorities-2019-2024/european-green-deal_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-menu__sublink\"\n   data-untranslated-label=\"Energy&#x20;and&#x20;the&#x20;Green&#x20;Deal&#x20;\"
         data-active-path=\"&#x2F;node&#x2F;6308\"\n>Energy and the Green Deal </a></li><li\n
         \       class=\"ecl-menu__subitem\"\n        data-ecl-menu-subitem\n      ><a\n
@@ -421,16 +487,16 @@ http_interactions:
         data-active-path=\"&#x2F;node&#x2F;4632\"\n>Equality platform for the energy
         sector</a></li><li class=\"ecl-menu__subitem ecl-menu__see-all\"><a\n  href=\"/strategy_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-menu__sublink\"\n
-        \ \n><span \n      class=\"ecl-link__label\">See all</span><span \n  class=\"wt-icon--arrow-left
+        \ \n><span\n      class=\"ecl-link__label\">See all</span><span \n  class=\"wt-icon--arrow-left
         ecl-icon ecl-icon--xs ecl-icon--rotate-180 ecl-link__icon ecl-icon--arrow-left\"\n
         \ aria-hidden=\"true\"\n  ></span></a></li></ul></div></li><li class=\"ecl-menu__item
         ecl-menu__item--has-children\" data-ecl-menu-item data-ecl-has-children aria-haspopup
-        data-expanded=\"false\" id=\"ecl-menu-item-ecl-menu-1321615578-3\"><a\n  href=\"/data-and-analysis_en\"\n
+        data-expanded=\"false\" id=\"ecl-menu-item-ecl-menu-393268704-3\"><a\n  href=\"/data-and-analysis_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-menu__link\"\n   data-untranslated-label=\"Data&#x20;and&#x20;analysis\"
-        data-active-path=\"&#x2F;node&#x2F;6525\" data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-1321615578-3-link\"\n>Data
+        data-active-path=\"&#x2F;node&#x2F;6525\" data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-393268704-3-link\"\n>Data
         and analysis</a><button\n  class=\"ecl-button ecl-button--tertiary ecl-button--m
         ecl-button--neutral ecl-menu__button-caret\"\n  type=\"button\"\n   data-ecl-menu-caret
-        aria-label=\"Access&#x20;item&#x27;s&#x20;children\" aria-describedby=\"ecl-menu-item-ecl-menu-1321615578-3-link\"
+        aria-label=\"Access&#x20;item&#x27;s&#x20;children\" aria-describedby=\"ecl-menu-item-ecl-menu-393268704-3-link\"
         aria-expanded=\"false\"\n><span class=\"ecl-button__container\"><span \n  class=\"wt-icon--corner-arrow
         ecl-icon ecl-icon--xs ecl-icon--rotate-180 ecl-button__icon ecl-icon--corner-arrow\"\n
         \ aria-hidden=\"true\"\n   data-ecl-icon></span></span></button><div\n    class=\"ecl-menu__mega\"\n
@@ -463,16 +529,16 @@ http_interactions:
         data-active-path=\"&#x2F;node&#x2F;5444\"\n>Eurobarometers on energy</a></li><li
         class=\"ecl-menu__subitem ecl-menu__see-all\"><a\n  href=\"/data-and-analysis_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-menu__sublink\"\n
-        \ \n><span \n      class=\"ecl-link__label\">See all</span><span \n  class=\"wt-icon--arrow-left
+        \ \n><span\n      class=\"ecl-link__label\">See all</span><span \n  class=\"wt-icon--arrow-left
         ecl-icon ecl-icon--xs ecl-icon--rotate-180 ecl-link__icon ecl-icon--arrow-left\"\n
         \ aria-hidden=\"true\"\n  ></span></a></li></ul></div></li><li class=\"ecl-menu__item
         ecl-menu__item--has-children\" data-ecl-menu-item data-ecl-has-children aria-haspopup
-        data-expanded=\"false\" id=\"ecl-menu-item-ecl-menu-1321615578-4\"><a\n  href=\"/energy-explained_en\"\n
+        data-expanded=\"false\" id=\"ecl-menu-item-ecl-menu-393268704-4\"><a\n  href=\"/energy-explained_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-menu__link\"\n   data-untranslated-label=\"Energy&#x20;explained\"
-        data-active-path=\"&#x2F;node&#x2F;4704\" data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-1321615578-4-link\"\n>Energy
+        data-active-path=\"&#x2F;node&#x2F;4704\" data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-393268704-4-link\"\n>Energy
         explained</a><button\n  class=\"ecl-button ecl-button--tertiary ecl-button--m
         ecl-button--neutral ecl-menu__button-caret\"\n  type=\"button\"\n   data-ecl-menu-caret
-        aria-label=\"Access&#x20;item&#x27;s&#x20;children\" aria-describedby=\"ecl-menu-item-ecl-menu-1321615578-4-link\"
+        aria-label=\"Access&#x20;item&#x27;s&#x20;children\" aria-describedby=\"ecl-menu-item-ecl-menu-393268704-4-link\"
         aria-expanded=\"false\"\n><span class=\"ecl-button__container\"><span \n  class=\"wt-icon--corner-arrow
         ecl-icon ecl-icon--xs ecl-icon--rotate-180 ecl-button__icon ecl-icon--corner-arrow\"\n
         \ aria-hidden=\"true\"\n   data-ecl-icon></span></span></button><div\n    class=\"ecl-menu__mega\"\n
@@ -498,16 +564,16 @@ http_interactions:
         data-active-path=\"&#x2F;node&#x2F;5848\"\n>Educational videos and a quiz</a></li><li
         class=\"ecl-menu__subitem ecl-menu__see-all\"><a\n  href=\"/energy-explained_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-menu__sublink\"\n
-        \ \n><span \n      class=\"ecl-link__label\">See all</span><span \n  class=\"wt-icon--arrow-left
+        \ \n><span\n      class=\"ecl-link__label\">See all</span><span \n  class=\"wt-icon--arrow-left
         ecl-icon ecl-icon--xs ecl-icon--rotate-180 ecl-link__icon ecl-icon--arrow-left\"\n
         \ aria-hidden=\"true\"\n  ></span></a></li></ul></div></li><li class=\"ecl-menu__item
         ecl-menu__item--has-children\" data-ecl-menu-item data-ecl-has-children aria-haspopup
-        data-expanded=\"false\" id=\"ecl-menu-item-ecl-menu-1321615578-5\"><a\n  href=\"/resources_en\"\n
+        data-expanded=\"false\" id=\"ecl-menu-item-ecl-menu-393268704-5\"><a\n  href=\"/resources_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-menu__link\"\n   data-untranslated-label=\"Resources\"
-        data-active-path=\"&#x2F;node&#x2F;6977\" data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-1321615578-5-link\"\n>Resources</a><button\n
+        data-active-path=\"&#x2F;node&#x2F;6977\" data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-393268704-5-link\"\n>Resources</a><button\n
         \ class=\"ecl-button ecl-button--tertiary ecl-button--m ecl-button--neutral
         ecl-menu__button-caret\"\n  type=\"button\"\n   data-ecl-menu-caret aria-label=\"Access&#x20;item&#x27;s&#x20;children\"
-        aria-describedby=\"ecl-menu-item-ecl-menu-1321615578-5-link\" aria-expanded=\"false\"\n><span
+        aria-describedby=\"ecl-menu-item-ecl-menu-393268704-5-link\" aria-expanded=\"false\"\n><span
         class=\"ecl-button__container\"><span \n  class=\"wt-icon--corner-arrow ecl-icon
         ecl-icon--xs ecl-icon--rotate-180 ecl-button__icon ecl-icon--corner-arrow\"\n
         \ aria-hidden=\"true\"\n   data-ecl-icon></span></span></button><div\n    class=\"ecl-menu__mega\"\n
@@ -526,16 +592,16 @@ http_interactions:
         data-active-path=\"&#x2F;node&#x2F;6521\"\n>Preparatory studies</a></li><li
         class=\"ecl-menu__subitem ecl-menu__see-all\"><a\n  href=\"/resources_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-menu__sublink\"\n
-        \ \n><span \n      class=\"ecl-link__label\">See all</span><span \n  class=\"wt-icon--arrow-left
+        \ \n><span\n      class=\"ecl-link__label\">See all</span><span \n  class=\"wt-icon--arrow-left
         ecl-icon ecl-icon--xs ecl-icon--rotate-180 ecl-link__icon ecl-icon--arrow-left\"\n
         \ aria-hidden=\"true\"\n  ></span></a></li></ul></div></li><li class=\"ecl-menu__item\"
-        data-ecl-menu-item id=\"ecl-menu-item-ecl-menu-1321615578-6\"><a\n  href=\"/events_en\"\n
+        data-ecl-menu-item id=\"ecl-menu-item-ecl-menu-393268704-6\"><a\n  href=\"/events_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-menu__link\"\n   data-untranslated-label=\"Events\"
-        data-active-path=\"&#x2F;node&#x2F;4\" data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-1321615578-6-link\"\n>Events</a></li><li
-        class=\"ecl-menu__item\" data-ecl-menu-item id=\"ecl-menu-item-ecl-menu-1321615578-7\"><a\n
+        data-active-path=\"&#x2F;node&#x2F;4\" data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-393268704-6-link\"\n>Events</a></li><li
+        class=\"ecl-menu__item\" data-ecl-menu-item id=\"ecl-menu-item-ecl-menu-393268704-7\"><a\n
         \ href=\"/news_en\"\n  class=\"ecl-link ecl-link--standalone ecl-menu__link\"\n
         \  data-untranslated-label=\"News\" data-active-path=\"&#x2F;node&#x2F;2\"
-        data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-1321615578-7-link\"\n>News</a></li></ul></section></div></nav>
+        data-ecl-menu-link id=\"ecl-menu-item-ecl-menu-393268704-7-link\"\n>News</a></li></ul></section></div></nav>
         \ \n</div>\n\n  </div>\n\n\n\n</header>\n\n            <div class=\"ecl-u-mb-2xl\"
         id=\"block-ewcms-theme-page-header\">\n  \n    \n      \n            \n  \n\n\n<div\n
         \ class=\"ecl-page-header ecl-page-header--description-top\"\n  \n><div class=\"ecl-page-header__container\"><div
@@ -566,19 +632,19 @@ http_interactions:
         ecl-col-l-3\">\n                      <nav\n  class=\"ecl-inpage-navigation
         oe-theme-ecl-inpage-navigation ecl-u-z-dropdown\"\n  data-ecl-auto-init=\"InpageNavigation\"
         data-ecl-auto-initialized=\"true\"\n  data-ecl-inpage-navigation=\"true\"\n
-        \ aria-labelledby=\"ecl-inpage-navigation-1674201758\"\n><div class=\"ecl-inpage-navigation__title\"
-        id=\"ecl-inpage-navigation-1674201758\">\n    Page contents\n  </div><div
-        class=\"ecl-inpage-navigation__body\"><div class=\"ecl-inpage-navigation__trigger-wrapper\"><button
-        \n      type=\"button\"\n      class=\"ecl-inpage-navigation__trigger\"\n
-        \     id=\"ecl-inpage-navigation-1674201758-trigger\"\n      data-ecl-inpage-navigation-trigger=\"true\"\n
-        \     aria-controls=\"ecl-inpage-navigation-list\"\n      aria-expanded=\"false\"><span\n
-        \         class=\"ecl-inpage-navigation__trigger-current\"\n          data-ecl-inpage-navigation-trigger-current=\"true\">Page
-        contents</span><span \n  class=\"wt-icon--corner-arrow ecl-icon ecl-icon--xs
-        ecl-icon--rotate-180 ecl-inpage-navigation__trigger-icon ecl-icon--corner-arrow\"\n
-        \ aria-hidden=\"false\"\n  ></span></button></div><ul class=\"ecl-inpage-navigation__list\"
-        data-ecl-inpage-navigation-list=\"true\" id=\"ecl-inpage-navigation-1674201758-list\"></ul></div></nav>\n\n\n
-        \             </div>\n              <div class=\"oe-theme-content-region ecl-col-l-9\">\n
-        \               <div id=\"block-ewcms-theme-main-page-content\" data-inpage-navigation-source-area=\"h2,
+        \ aria-labelledby=\"ecl-inpage-navigation-617398081\"\n><div class=\"ecl-inpage-navigation__title\"
+        id=\"ecl-inpage-navigation-617398081\">\n    Page contents\n  </div><div class=\"ecl-inpage-navigation__body\"><div
+        class=\"ecl-inpage-navigation__trigger-wrapper\"><button \n      type=\"button\"\n
+        \     class=\"ecl-inpage-navigation__trigger\"\n      id=\"ecl-inpage-navigation-617398081-trigger\"\n
+        \     data-ecl-inpage-navigation-trigger=\"true\"\n      aria-controls=\"ecl-inpage-navigation-list\"\n
+        \     aria-expanded=\"false\"><span\n          class=\"ecl-inpage-navigation__trigger-current\"\n
+        \         data-ecl-inpage-navigation-trigger-current=\"true\">Page contents</span><span
+        \n  class=\"wt-icon--corner-arrow ecl-icon ecl-icon--xs ecl-icon--rotate-180
+        ecl-inpage-navigation__trigger-icon ecl-icon--corner-arrow\"\n  aria-hidden=\"false\"\n
+        \ ></span></button></div><ul class=\"ecl-inpage-navigation__list\" data-ecl-inpage-navigation-list=\"true\"
+        id=\"ecl-inpage-navigation-617398081-list\"></ul></div></nav>\n\n\n              </div>\n
+        \             <div class=\"oe-theme-content-region ecl-col-l-9\">\n                <div
+        id=\"block-ewcms-theme-main-page-content\" data-inpage-navigation-source-area=\"h2,
         div.ecl-featured-item__heading\" class=\"ecl-u-mb-l\">\n  \n    \n      <article
         dir=\"ltr\">\n\n  \n    \n\n  \n  <div>\n    <div class=\"ecl\">    \n\n<div
         class=\"ecl-media-container ecl-media-container--custom-ratio ecl-u-mb-s ewcms-embed-large\"
@@ -595,103 +661,118 @@ http_interactions:
         to the Commission on Wednesdays and our subscribers receive the bulletin per
         mail every Thursday.</p><p><a href=\"https://ec.europa.eu/newsroom/ener/subscription-quick-generic-form-fullpage.cfm?service_id=238\"
         class=\"ecl-link ecl-link--primary-highlight\">Subscribe to the Weekly Oil
-        Bulletin</a></p>  \n  \n\n\n  \n  \n\n<div class=\"ecl-file\" data-ecl-file=\"\"
-        id=\"ecl-file-709135163\"><div class=\"ecl-file__container\"><span class=\"wt-icon--spreadsheet
-        ecl-icon ecl-icon--m ecl-file__icon ecl-icon--spreadsheet\" aria-hidden=\"true\"></span><div
-        class=\"ecl-file__info\"><ul class=\"ecl-file__detail-meta\"><li class=\"ecl-file__detail-meta-item\">17
-        SEPTEMBER 2026</li></ul><div class=\"ecl-file__title\" id=\"ecl-file-709135163-title\">Prices
-        with taxes latest prices (xlsx)</div></div></div><div class=\"ecl-file__footer\"><div
-        class=\"ecl-file__language\" id=\"ecl-file-709135163-lang\">English</div><div
-        class=\"ecl-file__meta\" id=\"ecl-file-709135163-meta\">(13.9 KB - XLSX)</div><div
-        class=\"ecl-file__action\"><a href=\"/document/download/264c2d0f-f161-4ea3-a777-78faae59bea0_en?filename=Weekly%20Oil%20Bulletin%20Weekly%20prices%20with%20Taxes%20-%202024-02-19.xlsx\"
-        class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-file__download\"
+        Bulletin</a></p>  \n  \n\n  \n  \n<div class=\"ecl-file\" data-ecl-file=\"\"
+        id=\"ecl-file-1341108149\"><article class=\"ecl-file__container\"><div class=\"ecl-file__info\"><div
+        class=\"ecl-file__icon-box\"><span class=\"wt-icon-phosphor--file-xls ecl-icon
+        ecl-icon--l ecl-file__icon ecl-icon-phosphor--file-xls\" aria-hidden=\"true\"></span></div><div
+        class=\"ecl-file__content\"><div class=\"ecl-file__title\" id=\"ecl-file-1341108149-title\">Prices
+        with taxes latest prices (xlsx)</div><div class=\"ecl-file__primary-meta\"><div
+        class=\"ecl-file__primary-meta-item\">3 December 2026</div></div></div></div><footer
+        class=\"ecl-file__footer\"><span class=\"ecl-file__language ecl-file__language--no-toggle\"
+        id=\"ecl-file-1341108149-lang\">English</span><div class=\"ecl-file__action\"><a
+        href=\"/document/download/264c2d0f-f161-4ea3-a777-78faae59bea0_en?filename=Weekly%20Oil%20Bulletin%20Weekly%20prices%20with%20Taxes%20-%202026-09-21.xlsx\"
+        class=\"ecl-link ecl-link--standalone ecl-link--brand ecl-link--icon ecl-file__download\"
         data-untranslated-label=\"Prices with taxes latest prices (xlsx)\" data-wt-preview=\"xlsx\"
-        id=\"ecl-file-709135163-link\" aria-labelledby=\"ecl-file-709135163-link-label
-        ecl-file-709135163-title ecl-file-709135163-lang ecl-file-709135163-meta\"><span
-        class=\"ecl-link__label\" id=\"ecl-file-709135163-link-label\">Download</span><span
-        class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-link__icon ecl-icon--download\"
-        aria-hidden=\"true\"></span></a></div></div></div>\n    \n  \n\n\n  \n  \n\n<div
-        class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-40126536\"><div class=\"ecl-file__container\"><span
-        class=\"wt-icon--spreadsheet ecl-icon ecl-icon--m ecl-file__icon ecl-icon--spreadsheet\"
-        aria-hidden=\"true\"></span><div class=\"ecl-file__info\"><ul class=\"ecl-file__detail-meta\"><li
-        class=\"ecl-file__detail-meta-item\">17 SEPTEMBER 2026</li></ul><div class=\"ecl-file__title\"
-        id=\"ecl-file-40126536-title\">Prices without taxes latest prices(xlsx)</div></div></div><div
-        class=\"ecl-file__footer\"><div class=\"ecl-file__language\" id=\"ecl-file-40126536-lang\">English</div><div
-        class=\"ecl-file__meta\" id=\"ecl-file-40126536-meta\">(16.95 KB - XLSX)</div><div
+        id=\"ecl-file-1341108149-link\" aria-labelledby=\"ecl-file-1341108149-link-label-text
+        ecl-file-1341108149-title ecl-file-1341108149-lang ecl-file-1341108149-meta\"><span
+        class=\"ecl-link__label\" id=\"ecl-file-1341108149-link-label\"><span id=\"ecl-file-1341108149-link-label-text\">Download</span><span
+        class=\"ecl-file__meta\" id=\"ecl-file-1341108149-meta\"> (16.51 KB - XLSX)</span></span><span
+        class=\"wt-icon-phosphor--download-simple ecl-icon ecl-icon--fluid ecl-link__icon
+        ecl-icon-phosphor--download-simple\" aria-hidden=\"true\"></span></a></div></footer></article></div>\n
+        \   \n  \n\n  \n  \n<div class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-628762558\"><article
+        class=\"ecl-file__container\"><div class=\"ecl-file__info\"><div class=\"ecl-file__icon-box\"><span
+        class=\"wt-icon-phosphor--file-xls ecl-icon ecl-icon--l ecl-file__icon ecl-icon-phosphor--file-xls\"
+        aria-hidden=\"true\"></span></div><div class=\"ecl-file__content\"><div class=\"ecl-file__title\"
+        id=\"ecl-file-628762558-title\">Prices without taxes latest prices(xlsx)</div><div
+        class=\"ecl-file__primary-meta\"><div class=\"ecl-file__primary-meta-item\">3
+        December 2026</div></div></div></div><footer class=\"ecl-file__footer\"><span
+        class=\"ecl-file__language ecl-file__language--no-toggle\" id=\"ecl-file-628762558-lang\">English</span><div
         class=\"ecl-file__action\"><a href=\"/document/download/78311f92-68f8-4b82-b5cf-1293beeaae77_en?filename=Weekly%20Oil%20Bulletin%20Weekly%20prices%20without%20taxes%20-%202024-02-19.xlsx\"
-        class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-file__download\"
+        class=\"ecl-link ecl-link--standalone ecl-link--brand ecl-link--icon ecl-file__download\"
         data-untranslated-label=\"Prices without taxes latest prices(xlsx)\" data-wt-preview=\"xlsx\"
-        id=\"ecl-file-40126536-link\" aria-labelledby=\"ecl-file-40126536-link-label
-        ecl-file-40126536-title ecl-file-40126536-lang ecl-file-40126536-meta\"><span
-        class=\"ecl-link__label\" id=\"ecl-file-40126536-link-label\">Download</span><span
-        class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-link__icon ecl-icon--download\"
-        aria-hidden=\"true\"></span></a></div></div></div>\n    \n  \n\n\n  \n  \n\n<div
-        class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-938558222\"><div class=\"ecl-file__container\"><span
-        class=\"wt-icon--file ecl-icon ecl-icon--m ecl-file__icon ecl-icon--file\"
-        aria-hidden=\"true\"></span><div class=\"ecl-file__info\"><ul class=\"ecl-file__detail-meta\"><li
-        class=\"ecl-file__detail-meta-item\">17 SEPTEMBER 2026</li></ul><div class=\"ecl-file__title\"
-        id=\"ecl-file-938558222-title\">Map eurosuper 95 (pdf)</div></div></div><div
-        class=\"ecl-file__footer\"><div class=\"ecl-file__language\" id=\"ecl-file-938558222-lang\">English</div><div
-        class=\"ecl-file__meta\" id=\"ecl-file-938558222-meta\">(241.77 KB - PDF)</div><div
-        class=\"ecl-file__action\"><a href=\"/document/download/0241d6bb-e34f-46bb-a75e-5a99a8b3db26_en?filename=WOB%20-%20map%20-%20eurosuper%2095%20-%202024-04-22.pdf\"
-        class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-file__download\"
+        id=\"ecl-file-628762558-link\" aria-labelledby=\"ecl-file-628762558-link-label-text
+        ecl-file-628762558-title ecl-file-628762558-lang ecl-file-628762558-meta\"><span
+        class=\"ecl-link__label\" id=\"ecl-file-628762558-link-label\"><span id=\"ecl-file-628762558-link-label-text\">Download</span><span
+        class=\"ecl-file__meta\" id=\"ecl-file-628762558-meta\"> (16.96 KB - XLSX)</span></span><span
+        class=\"wt-icon-phosphor--download-simple ecl-icon ecl-icon--fluid ecl-link__icon
+        ecl-icon-phosphor--download-simple\" aria-hidden=\"true\"></span></a></div></footer></article></div>\n
+        \   \n  \n\n  \n  \n<div class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-361833669\"><article
+        class=\"ecl-file__container\"><div class=\"ecl-file__info\"><div class=\"ecl-file__icon-box\"><span
+        class=\"wt-icon-phosphor--file-pdf ecl-icon ecl-icon--l ecl-file__icon ecl-icon-phosphor--file-pdf\"
+        aria-hidden=\"true\"></span></div><div class=\"ecl-file__content\"><div class=\"ecl-file__title\"
+        id=\"ecl-file-361833669-title\">Map eurosuper 95 (pdf)</div><div class=\"ecl-file__primary-meta\"><div
+        class=\"ecl-file__primary-meta-item\">3 December 2026</div></div></div></div><footer
+        class=\"ecl-file__footer\"><span class=\"ecl-file__language ecl-file__language--no-toggle\"
+        id=\"ecl-file-361833669-lang\">English</span><div class=\"ecl-file__action\"><a
+        href=\"/document/download/0241d6bb-e34f-46bb-a75e-5a99a8b3db26_en?filename=WOB%20-%20map%20-%20eurosuper%2095%20-%202024-04-22.pdf\"
+        class=\"ecl-link ecl-link--standalone ecl-link--brand ecl-link--icon ecl-file__download\"
         data-untranslated-label=\"Map eurosuper 95 (pdf)\" data-wt-preview=\"pdf\"
-        id=\"ecl-file-938558222-link\" aria-labelledby=\"ecl-file-938558222-link-label
-        ecl-file-938558222-title ecl-file-938558222-lang ecl-file-938558222-meta\"><span
-        class=\"ecl-link__label\" id=\"ecl-file-938558222-link-label\">Download</span><span
-        class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-link__icon ecl-icon--download\"
-        aria-hidden=\"true\"></span></a></div></div></div>\n    \n  \n\n\n  \n  \n\n<div
-        class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-980639094\"><div class=\"ecl-file__container\"><span
-        class=\"wt-icon--file ecl-icon ecl-icon--m ecl-file__icon ecl-icon--file\"
-        aria-hidden=\"true\"></span><div class=\"ecl-file__info\"><ul class=\"ecl-file__detail-meta\"><li
-        class=\"ecl-file__detail-meta-item\">17 SEPTEMBER 2026</li></ul><div class=\"ecl-file__title\"
-        id=\"ecl-file-980639094-title\">Map diesel (pdf)</div></div></div><div class=\"ecl-file__footer\"><div
-        class=\"ecl-file__language\" id=\"ecl-file-980639094-lang\">English</div><div
-        class=\"ecl-file__meta\" id=\"ecl-file-980639094-meta\">(240.87 KB - PDF)</div><div
-        class=\"ecl-file__action\"><a href=\"/document/download/b67af0e5-3ff6-496d-88fe-d6b5a3a873c3_en?filename=WOB%20-%20map%20-%20diesel%20-%202024-04-22.pdf\"
-        class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-file__download\"
-        data-untranslated-label=\"Map diesel (pdf)\" data-wt-preview=\"pdf\" id=\"ecl-file-980639094-link\"
-        aria-labelledby=\"ecl-file-980639094-link-label ecl-file-980639094-title ecl-file-980639094-lang
-        ecl-file-980639094-meta\"><span class=\"ecl-link__label\" id=\"ecl-file-980639094-link-label\">Download</span><span
-        class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-link__icon ecl-icon--download\"
-        aria-hidden=\"true\"></span></a></div></div></div>\n  <h2>Taxes on petroleum
-        products</h2><p>Information on value added taxes (VAT), excise duties, and
-        other indirect taxes for petroleum products in EU countries.</p>  \n  \n\n\n
-        \ \n  \n\n<div class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-1848081155\"><div
-        class=\"ecl-file__container\"><span class=\"wt-icon--spreadsheet ecl-icon
-        ecl-icon--m ecl-file__icon ecl-icon--spreadsheet\" aria-hidden=\"true\"></span><div
-        class=\"ecl-file__info\"><ul class=\"ecl-file__detail-meta\"><li class=\"ecl-file__detail-meta-item\">17
-        SEPTEMBER 2026</li></ul><div class=\"ecl-file__title\" id=\"ecl-file-1848081155-title\">Oil
-        Bulletin Duties and taxes (xlsx)</div></div></div><div class=\"ecl-file__footer\"><div
-        class=\"ecl-file__language\" id=\"ecl-file-1848081155-lang\">English</div><div
-        class=\"ecl-file__meta\" id=\"ecl-file-1848081155-meta\">(22.54 KB - XLSX)</div><div
-        class=\"ecl-file__action\"><a href=\"/document/download/ccdc6e96-6792-40cb-b0b4-b6609f1e30d0_en?filename=Oil_Bulletin_Duties_and_taxes.xlsx\"
-        class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-file__download\"
+        id=\"ecl-file-361833669-link\" aria-labelledby=\"ecl-file-361833669-link-label-text
+        ecl-file-361833669-title ecl-file-361833669-lang ecl-file-361833669-meta\"><span
+        class=\"ecl-link__label\" id=\"ecl-file-361833669-link-label\"><span id=\"ecl-file-361833669-link-label-text\">Download</span><span
+        class=\"ecl-file__meta\" id=\"ecl-file-361833669-meta\"> (247.82 KB - PDF)</span></span><span
+        class=\"wt-icon-phosphor--download-simple ecl-icon ecl-icon--fluid ecl-link__icon
+        ecl-icon-phosphor--download-simple\" aria-hidden=\"true\"></span></a></div></footer></article></div>\n
+        \   \n  \n\n  \n  \n<div class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-518559249\"><article
+        class=\"ecl-file__container\"><div class=\"ecl-file__info\"><div class=\"ecl-file__icon-box\"><span
+        class=\"wt-icon-phosphor--file-pdf ecl-icon ecl-icon--l ecl-file__icon ecl-icon-phosphor--file-pdf\"
+        aria-hidden=\"true\"></span></div><div class=\"ecl-file__content\"><div class=\"ecl-file__title\"
+        id=\"ecl-file-518559249-title\">Map diesel (pdf)</div><div class=\"ecl-file__primary-meta\"><div
+        class=\"ecl-file__primary-meta-item\">3 December 2026</div></div></div></div><footer
+        class=\"ecl-file__footer\"><span class=\"ecl-file__language ecl-file__language--no-toggle\"
+        id=\"ecl-file-518559249-lang\">English</span><div class=\"ecl-file__action\"><a
+        href=\"/document/download/b67af0e5-3ff6-496d-88fe-d6b5a3a873c3_en?filename=WOB%20-%20map%20-%20diesel%20-%202024-04-22.pdf\"
+        class=\"ecl-link ecl-link--standalone ecl-link--brand ecl-link--icon ecl-file__download\"
+        data-untranslated-label=\"Map diesel (pdf)\" data-wt-preview=\"pdf\" id=\"ecl-file-518559249-link\"
+        aria-labelledby=\"ecl-file-518559249-link-label-text ecl-file-518559249-title
+        ecl-file-518559249-lang ecl-file-518559249-meta\"><span class=\"ecl-link__label\"
+        id=\"ecl-file-518559249-link-label\"><span id=\"ecl-file-518559249-link-label-text\">Download</span><span
+        class=\"ecl-file__meta\" id=\"ecl-file-518559249-meta\"> (243.51 KB - PDF)</span></span><span
+        class=\"wt-icon-phosphor--download-simple ecl-icon ecl-icon--fluid ecl-link__icon
+        ecl-icon-phosphor--download-simple\" aria-hidden=\"true\"></span></a></div></footer></article></div>\n
+        \ <h2>Taxes on petroleum products</h2><p>Information on value added taxes
+        (VAT), excise duties, and other indirect taxes for petroleum products in EU
+        countries.</p>  \n  \n\n  \n  \n<div class=\"ecl-file\" data-ecl-file=\"\"
+        id=\"ecl-file-1429573221\"><article class=\"ecl-file__container\"><div class=\"ecl-file__info\"><div
+        class=\"ecl-file__icon-box\"><span class=\"wt-icon-phosphor--file-xls ecl-icon
+        ecl-icon--l ecl-file__icon ecl-icon-phosphor--file-xls\" aria-hidden=\"true\"></span></div><div
+        class=\"ecl-file__content\"><div class=\"ecl-file__title\" id=\"ecl-file-1429573221-title\">Oil
+        Bulletin Duties and taxes (xlsx)</div><div class=\"ecl-file__primary-meta\"><div
+        class=\"ecl-file__primary-meta-item\">3 December 2026</div></div></div></div><footer
+        class=\"ecl-file__footer\"><span class=\"ecl-file__language ecl-file__language--no-toggle\"
+        id=\"ecl-file-1429573221-lang\">English</span><div class=\"ecl-file__action\"><a
+        href=\"/document/download/ccdc6e96-6792-40cb-b0b4-b6609f1e30d0_en?filename=Oil_Bulletin_Duties_and_taxes.xlsx\"
+        class=\"ecl-link ecl-link--standalone ecl-link--brand ecl-link--icon ecl-file__download\"
         data-untranslated-label=\"Oil Bulletin Duties and taxes (xlsx)\" data-wt-preview=\"xlsx\"
-        id=\"ecl-file-1848081155-link\" aria-labelledby=\"ecl-file-1848081155-link-label
-        ecl-file-1848081155-title ecl-file-1848081155-lang ecl-file-1848081155-meta\"><span
-        class=\"ecl-link__label\" id=\"ecl-file-1848081155-link-label\">Download</span><span
-        class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-link__icon ecl-icon--download\"
-        aria-hidden=\"true\"></span></a></div></div></div>\n  <h2>Price developments</h2><p>Information
-        on price developments (with and without taxes), VAT, excise duties, and consumption
-        of petroleum products in EU countries over time.</p>  \n  \n\n\n  \n  \n\n<div
-        class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-444102299\"><div class=\"ecl-file__container\"><span
-        class=\"wt-icon--spreadsheet ecl-icon ecl-icon--m ecl-file__icon ecl-icon--spreadsheet\"
-        aria-hidden=\"true\"></span><div class=\"ecl-file__info\"><ul class=\"ecl-file__detail-meta\"><li
-        class=\"ecl-file__detail-meta-item\">17 SEPTEMBER 2026</li></ul><div class=\"ecl-file__title\"
-        id=\"ecl-file-444102299-title\">Price developments 2005 onwards (xlsx) </div></div></div><div
-        class=\"ecl-file__footer\"><div class=\"ecl-file__language\" id=\"ecl-file-444102299-lang\">English</div><div
-        class=\"ecl-file__meta\" id=\"ecl-file-444102299-meta\">(4.26 MB - XLSX)</div><div
-        class=\"ecl-file__action\"><a href=\"/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx\"
-        class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-file__download\"
+        id=\"ecl-file-1429573221-link\" aria-labelledby=\"ecl-file-1429573221-link-label-text
+        ecl-file-1429573221-title ecl-file-1429573221-lang ecl-file-1429573221-meta\"><span
+        class=\"ecl-link__label\" id=\"ecl-file-1429573221-link-label\"><span id=\"ecl-file-1429573221-link-label-text\">Download</span><span
+        class=\"ecl-file__meta\" id=\"ecl-file-1429573221-meta\"> (22.51 KB - XLSX)</span></span><span
+        class=\"wt-icon-phosphor--download-simple ecl-icon ecl-icon--fluid ecl-link__icon
+        ecl-icon-phosphor--download-simple\" aria-hidden=\"true\"></span></a></div></footer></article></div>\n
+        \ <h2>Price developments</h2><p>Information on price developments (with and
+        without taxes), VAT, excise duties, and consumption of petroleum products
+        in EU countries over time.</p>  \n  \n\n  \n  \n<div class=\"ecl-file\" data-ecl-file=\"\"
+        id=\"ecl-file-207594078\"><article class=\"ecl-file__container\"><div class=\"ecl-file__info\"><div
+        class=\"ecl-file__icon-box\"><span class=\"wt-icon-phosphor--file-xls ecl-icon
+        ecl-icon--l ecl-file__icon ecl-icon-phosphor--file-xls\" aria-hidden=\"true\"></span></div><div
+        class=\"ecl-file__content\"><div class=\"ecl-file__title\" id=\"ecl-file-207594078-title\">Price
+        developments 2005 onwards (xlsx) </div><div class=\"ecl-file__primary-meta\"><div
+        class=\"ecl-file__primary-meta-item\">3 December 2026</div></div></div></div><footer
+        class=\"ecl-file__footer\"><span class=\"ecl-file__language ecl-file__language--no-toggle\"
+        id=\"ecl-file-207594078-lang\">English</span><div class=\"ecl-file__action\"><a
+        href=\"/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx\"
+        class=\"ecl-link ecl-link--standalone ecl-link--brand ecl-link--icon ecl-file__download\"
         data-untranslated-label=\"Price developments 2005 onwards (xlsx) \" data-wt-preview=\"xlsx\"
-        id=\"ecl-file-444102299-link\" aria-labelledby=\"ecl-file-444102299-link-label
-        ecl-file-444102299-title ecl-file-444102299-lang ecl-file-444102299-meta\"><span
-        class=\"ecl-link__label\" id=\"ecl-file-444102299-link-label\">Download</span><span
-        class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-link__icon ecl-icon--download\"
-        aria-hidden=\"true\"></span></a></div></div></div>\n  <h2>Methodological notes
-        on price reporting</h2><div class=\"ecl-table-responsive\"><table class=\"ecl-table\"><tbody
-        class=\"ecl-table__body\"><tr class=\"ecl-table__row\"><td><a href=\"/document/download/a99a3695-dfa9-49bf-98b4-192a97f19b7b_en?filename=2018_austria_notes.pdf\"
+        id=\"ecl-file-207594078-link\" aria-labelledby=\"ecl-file-207594078-link-label-text
+        ecl-file-207594078-title ecl-file-207594078-lang ecl-file-207594078-meta\"><span
+        class=\"ecl-link__label\" id=\"ecl-file-207594078-link-label\"><span id=\"ecl-file-207594078-link-label-text\">Download</span><span
+        class=\"ecl-file__meta\" id=\"ecl-file-207594078-meta\"> (4.31 MB - XLSX)</span></span><span
+        class=\"wt-icon-phosphor--download-simple ecl-icon ecl-icon--fluid ecl-link__icon
+        ecl-icon-phosphor--download-simple\" aria-hidden=\"true\"></span></a></div></footer></article></div>\n
+        \ <h2>Methodological notes on price reporting</h2><div class=\"ecl-table-responsive\"><table
+        class=\"ecl-table\"><tbody class=\"ecl-table__body\"><tr class=\"ecl-table__row\"><td><a
+        href=\"/document/download/a99a3695-dfa9-49bf-98b4-192a97f19b7b_en?filename=2018_austria_notes.pdf\"
         data-entity-type=\"external\">Austria</a></td><td><a href=\"/document/download/7d7b3f3f-1135-46e5-b5b2-8e9af64c4fbc_en?filename=2018_belgium_notes.pdf\"
         data-entity-type=\"external\" class=\"ecl-link\">Belgium</a></td><td><a href=\"/document/download/21f400ed-370a-4b39-8254-c5d5f020c49d_en?filename=2018_bulgaria_notes.pdf\"
         data-entity-type=\"external\" class=\"ecl-link\">Bulgaria</a></td><td><a href=\"/document/download/9a76e6a8-b415-4ac9-bdaa-74d54477f317_en?filename=CROATIA%202021.pdf\"
@@ -727,112 +808,123 @@ http_interactions:
         data-entity-type=\"external\" class=\"ecl-link\">Slovenia</a></td><td><a href=\"/document/download/03d1245b-ee6b-48eb-9bea-57b5f36b82a2_en?filename=2018_spain_notes.pdf\"
         data-entity-type=\"external\" class=\"ecl-link\">Spain</a></td><td><a href=\"/document/download/63e28722-65d8-4725-b527-28ea7701cee8_en?filename=2018_sweden_notes.pdf\"
         data-entity-type=\"external\" class=\"ecl-link\">Sweden</a></td><td> </td></tr></tbody></table></div><h2>Documents</h2>
-        \ \n  \n\n\n\n  \n\n<div class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-1102957550\"><div
-        class=\"ecl-file__container\"><span class=\"wt-icon--file ecl-icon ecl-icon--m
-        ecl-file__icon ecl-icon--file\" aria-hidden=\"true\"></span><div class=\"ecl-file__info\"><ul
-        class=\"ecl-file__detail-meta\"><li class=\"ecl-file__detail-meta-item\">11
-        DECEMBER 2013</li></ul><div class=\"ecl-file__title\" id=\"ecl-file-1102957550-title\">Commission
-        Recommendation on Reporting Weekly Petroleum Product Prices [COM(2013) 8737)</div></div></div><div
-        class=\"ecl-file__footer\"><div class=\"ecl-file__language\" id=\"ecl-file-1102957550-lang\">English</div><div
-        class=\"ecl-file__meta\" id=\"ecl-file-1102957550-meta\">(HTML)</div><div
-        class=\"ecl-file__action\"><a href=\"/document/download/3b1e5e6f-99bf-4f2a-b3e6-9da76571833a_en\"
-        class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-file__download\"
-        data-untranslated-label=\"Commission Recommendation on Reporting Weekly Petroleum
-        Product Prices [COM(2013) 8737)\" id=\"ecl-file-1102957550-link\" aria-labelledby=\"ecl-file-1102957550-link-label
-        ecl-file-1102957550-title ecl-file-1102957550-lang ecl-file-1102957550-meta\"><span
-        class=\"ecl-link__label\" id=\"ecl-file-1102957550-link-label\">Download</span><span
-        class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-link__icon ecl-icon--download\"
-        aria-hidden=\"true\"></span></a></div></div></div>\n    \n  \n\n\n\n  \n\n<div
-        class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-116768166\"><div class=\"ecl-file__container\"><span
-        class=\"wt-icon--file ecl-icon ecl-icon--m ecl-file__icon ecl-icon--file\"
-        aria-hidden=\"true\"></span><div class=\"ecl-file__info\"><ul class=\"ecl-file__detail-meta\"><li
-        class=\"ecl-file__detail-meta-item\">11 DECEMBER 2013</li></ul><div class=\"ecl-file__title\"
-        id=\"ecl-file-116768166-title\">Annex Commission Recommendation on Reporting
-        Weekly Petroleum Product Prices [COM(2013) 8737)</div></div></div><div class=\"ecl-file__footer\"><div
-        class=\"ecl-file__language\" id=\"ecl-file-116768166-lang\">English</div><div
-        class=\"ecl-file__meta\" id=\"ecl-file-116768166-meta\">(HTML)</div><div class=\"ecl-file__action\"><a
+        \ \n  \n\n\n  \n<div class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-2142123069\"><article
+        class=\"ecl-file__container\"><div class=\"ecl-file__info\"><div class=\"ecl-file__icon-box\"><span
+        class=\"wt-icon-phosphor--file ecl-icon ecl-icon--l ecl-file__icon ecl-icon-phosphor--file\"
+        aria-hidden=\"true\"></span></div><div class=\"ecl-file__content\"><div class=\"ecl-file__title\"
+        id=\"ecl-file-2142123069-title\">Commission Recommendation on Reporting Weekly
+        Petroleum Product Prices [COM(2013) 8737)</div><div class=\"ecl-file__primary-meta\"><div
+        class=\"ecl-file__primary-meta-item\">11 December 2013</div></div></div></div><footer
+        class=\"ecl-file__footer\"><span class=\"ecl-file__language ecl-file__language--no-toggle\"
+        id=\"ecl-file-2142123069-lang\">English</span><div class=\"ecl-file__action\"><a
+        href=\"/document/download/3b1e5e6f-99bf-4f2a-b3e6-9da76571833a_en\" class=\"ecl-link
+        ecl-link--standalone ecl-link--brand ecl-link--icon ecl-file__download\" data-untranslated-label=\"Commission
+        Recommendation on Reporting Weekly Petroleum Product Prices [COM(2013) 8737)\"
+        id=\"ecl-file-2142123069-link\" aria-labelledby=\"ecl-file-2142123069-link-label-text
+        ecl-file-2142123069-title ecl-file-2142123069-lang ecl-file-2142123069-meta\"><span
+        class=\"ecl-link__label\" id=\"ecl-file-2142123069-link-label\"><span id=\"ecl-file-2142123069-link-label-text\">Download</span><span
+        class=\"ecl-file__meta\" id=\"ecl-file-2142123069-meta\"> (HTML)</span></span><span
+        class=\"wt-icon-phosphor--download-simple ecl-icon ecl-icon--fluid ecl-link__icon
+        ecl-icon-phosphor--download-simple\" aria-hidden=\"true\"></span></a></div></footer></article></div>\n
+        \   \n  \n\n\n  \n<div class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-1914581900\"><article
+        class=\"ecl-file__container\"><div class=\"ecl-file__info\"><div class=\"ecl-file__icon-box\"><span
+        class=\"wt-icon-phosphor--file ecl-icon ecl-icon--l ecl-file__icon ecl-icon-phosphor--file\"
+        aria-hidden=\"true\"></span></div><div class=\"ecl-file__content\"><div class=\"ecl-file__title\"
+        id=\"ecl-file-1914581900-title\">Annex Commission Recommendation on Reporting
+        Weekly Petroleum Product Prices [COM(2013) 8737)</div><div class=\"ecl-file__primary-meta\"><div
+        class=\"ecl-file__primary-meta-item\">11 December 2013</div></div></div></div><footer
+        class=\"ecl-file__footer\"><span class=\"ecl-file__language ecl-file__language--no-toggle\"
+        id=\"ecl-file-1914581900-lang\">English</span><div class=\"ecl-file__action\"><a
         href=\"/document/download/c9fc9e09-2200-4803-a5a1-bd515a4ed213_en\" class=\"ecl-link
-        ecl-link--standalone ecl-link--icon ecl-file__download\" data-untranslated-label=\"Annex
+        ecl-link--standalone ecl-link--brand ecl-link--icon ecl-file__download\" data-untranslated-label=\"Annex
         Commission Recommendation on Reporting Weekly Petroleum Product Prices [COM(2013)
-        8737)\" id=\"ecl-file-116768166-link\" aria-labelledby=\"ecl-file-116768166-link-label
-        ecl-file-116768166-title ecl-file-116768166-lang ecl-file-116768166-meta\"><span
-        class=\"ecl-link__label\" id=\"ecl-file-116768166-link-label\">Download</span><span
-        class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-link__icon ecl-icon--download\"
-        aria-hidden=\"true\"></span></a></div></div></div>\n    \n  \n\n\n\n  \n\n<div
-        class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-1880946320\"><div class=\"ecl-file__container\"><span
-        class=\"wt-icon--file ecl-icon ecl-icon--m ecl-file__icon ecl-icon--file\"
-        aria-hidden=\"true\"></span><div class=\"ecl-file__info\"><ul class=\"ecl-file__detail-meta\"><li
-        class=\"ecl-file__detail-meta-item\">1 FEBRUARY 2009</li></ul><div class=\"ecl-file__title\"
-        id=\"ecl-file-1880946320-title\">Oil Bulletin survey 2008</div></div></div><div
-        class=\"ecl-file__footer\"><div class=\"ecl-file__language\" id=\"ecl-file-1880946320-lang\">English</div><div
-        class=\"ecl-file__meta\" id=\"ecl-file-1880946320-meta\">(HTML)</div><div
-        class=\"ecl-file__action\"><a href=\"/document/download/8782dccd-4cc6-4e6d-ae70-a219ede15f9c_en\"
-        class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-file__download\"
-        data-untranslated-label=\"Oil Bulletin survey 2008\" id=\"ecl-file-1880946320-link\"
-        aria-labelledby=\"ecl-file-1880946320-link-label ecl-file-1880946320-title
-        ecl-file-1880946320-lang ecl-file-1880946320-meta\"><span class=\"ecl-link__label\"
-        id=\"ecl-file-1880946320-link-label\">Download</span><span class=\"wt-icon--download
-        ecl-icon ecl-icon--fluid ecl-link__icon ecl-icon--download\" aria-hidden=\"true\"></span></a></div></div></div>\n
-        \   \n  \n\n\n\n  \n\n<div class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-1883464245\"><div
-        class=\"ecl-file__container\"><span class=\"wt-icon--file ecl-icon ecl-icon--m
-        ecl-file__icon ecl-icon--file\" aria-hidden=\"true\"></span><div class=\"ecl-file__info\"><ul
-        class=\"ecl-file__detail-meta\"><li class=\"ecl-file__detail-meta-item\">1
-        FEBRUARY 2009</li></ul><div class=\"ecl-file__title\" id=\"ecl-file-1883464245-title\">Oil
-        Bulletin data collection methodology 2008</div></div></div><div class=\"ecl-file__footer\"><div
-        class=\"ecl-file__language\" id=\"ecl-file-1883464245-lang\">English</div><div
-        class=\"ecl-file__meta\" id=\"ecl-file-1883464245-meta\">(HTML)</div><div
+        8737)\" id=\"ecl-file-1914581900-link\" aria-labelledby=\"ecl-file-1914581900-link-label-text
+        ecl-file-1914581900-title ecl-file-1914581900-lang ecl-file-1914581900-meta\"><span
+        class=\"ecl-link__label\" id=\"ecl-file-1914581900-link-label\"><span id=\"ecl-file-1914581900-link-label-text\">Download</span><span
+        class=\"ecl-file__meta\" id=\"ecl-file-1914581900-meta\"> (HTML)</span></span><span
+        class=\"wt-icon-phosphor--download-simple ecl-icon ecl-icon--fluid ecl-link__icon
+        ecl-icon-phosphor--download-simple\" aria-hidden=\"true\"></span></a></div></footer></article></div>\n
+        \   \n  \n\n\n  \n<div class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-1313075624\"><article
+        class=\"ecl-file__container\"><div class=\"ecl-file__info\"><div class=\"ecl-file__icon-box\"><span
+        class=\"wt-icon-phosphor--file ecl-icon ecl-icon--l ecl-file__icon ecl-icon-phosphor--file\"
+        aria-hidden=\"true\"></span></div><div class=\"ecl-file__content\"><div class=\"ecl-file__title\"
+        id=\"ecl-file-1313075624-title\">Oil Bulletin survey 2008</div><div class=\"ecl-file__primary-meta\"><div
+        class=\"ecl-file__primary-meta-item\">1 February 2009</div></div></div></div><footer
+        class=\"ecl-file__footer\"><span class=\"ecl-file__language ecl-file__language--no-toggle\"
+        id=\"ecl-file-1313075624-lang\">English</span><div class=\"ecl-file__action\"><a
+        href=\"/document/download/8782dccd-4cc6-4e6d-ae70-a219ede15f9c_en\" class=\"ecl-link
+        ecl-link--standalone ecl-link--brand ecl-link--icon ecl-file__download\" data-untranslated-label=\"Oil
+        Bulletin survey 2008\" id=\"ecl-file-1313075624-link\" aria-labelledby=\"ecl-file-1313075624-link-label-text
+        ecl-file-1313075624-title ecl-file-1313075624-lang ecl-file-1313075624-meta\"><span
+        class=\"ecl-link__label\" id=\"ecl-file-1313075624-link-label\"><span id=\"ecl-file-1313075624-link-label-text\">Download</span><span
+        class=\"ecl-file__meta\" id=\"ecl-file-1313075624-meta\"> (HTML)</span></span><span
+        class=\"wt-icon-phosphor--download-simple ecl-icon ecl-icon--fluid ecl-link__icon
+        ecl-icon-phosphor--download-simple\" aria-hidden=\"true\"></span></a></div></footer></article></div>\n
+        \   \n  \n\n\n  \n<div class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-2021311273\"><article
+        class=\"ecl-file__container\"><div class=\"ecl-file__info\"><div class=\"ecl-file__icon-box\"><span
+        class=\"wt-icon-phosphor--file ecl-icon ecl-icon--l ecl-file__icon ecl-icon-phosphor--file\"
+        aria-hidden=\"true\"></span></div><div class=\"ecl-file__content\"><div class=\"ecl-file__title\"
+        id=\"ecl-file-2021311273-title\">Oil Bulletin data collection methodology
+        2008</div><div class=\"ecl-file__primary-meta\"><div class=\"ecl-file__primary-meta-item\">1
+        February 2009</div></div></div></div><footer class=\"ecl-file__footer\"><span
+        class=\"ecl-file__language ecl-file__language--no-toggle\" id=\"ecl-file-2021311273-lang\">English</span><div
         class=\"ecl-file__action\"><a href=\"/document/download/f1fe97e3-d2ba-4ff9-ac4a-8bfc1283180d_en\"
-        class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-file__download\"
+        class=\"ecl-link ecl-link--standalone ecl-link--brand ecl-link--icon ecl-file__download\"
         data-untranslated-label=\"Oil Bulletin data collection methodology 2008\"
-        id=\"ecl-file-1883464245-link\" aria-labelledby=\"ecl-file-1883464245-link-label
-        ecl-file-1883464245-title ecl-file-1883464245-lang ecl-file-1883464245-meta\"><span
-        class=\"ecl-link__label\" id=\"ecl-file-1883464245-link-label\">Download</span><span
-        class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-link__icon ecl-icon--download\"
-        aria-hidden=\"true\"></span></a></div></div></div>\n    \n  \n\n\n\n  \n\n<div
-        class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-1081828681\"><div class=\"ecl-file__container\"><span
-        class=\"wt-icon--file ecl-icon ecl-icon--m ecl-file__icon ecl-icon--file\"
-        aria-hidden=\"true\"></span><div class=\"ecl-file__info\"><ul class=\"ecl-file__detail-meta\"><li
-        class=\"ecl-file__detail-meta-item\">14 AUGUST 1999</li></ul><div class=\"ecl-file__title\"
-        id=\"ecl-file-1081828681-title\">Commission Decision on Crude Oil Supply Costs
-        and the Consumer Prices of Petroleum Products (1999/566/EC)</div></div></div><div
-        class=\"ecl-file__footer\"><div class=\"ecl-file__language\" id=\"ecl-file-1081828681-lang\">English</div><div
-        class=\"ecl-file__meta\" id=\"ecl-file-1081828681-meta\">(HTML)</div><div
-        class=\"ecl-file__action\"><a href=\"/document/download/03e803a4-8ac7-4801-b9a4-11ade2bf0f7e_en\"
-        class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-file__download\"
-        data-untranslated-label=\"Commission Decision on Crude Oil Supply Costs and
-        the Consumer Prices of Petroleum Products (1999/566/EC)\" id=\"ecl-file-1081828681-link\"
-        aria-labelledby=\"ecl-file-1081828681-link-label ecl-file-1081828681-title
-        ecl-file-1081828681-lang ecl-file-1081828681-meta\"><span class=\"ecl-link__label\"
-        id=\"ecl-file-1081828681-link-label\">Download</span><span class=\"wt-icon--download
-        ecl-icon ecl-icon--fluid ecl-link__icon ecl-icon--download\" aria-hidden=\"true\"></span></a></div></div></div>\n
-        \   \n  \n\n\n\n  \n\n<div class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-38806307\"><div
-        class=\"ecl-file__container\"><span class=\"wt-icon--file ecl-icon ecl-icon--m
-        ecl-file__icon ecl-icon--file\" aria-hidden=\"true\"></span><div class=\"ecl-file__info\"><ul
-        class=\"ecl-file__detail-meta\"><li class=\"ecl-file__detail-meta-item\">28
-        APRIL 1999</li></ul><div class=\"ecl-file__title\" id=\"ecl-file-38806307-title\">Council
+        id=\"ecl-file-2021311273-link\" aria-labelledby=\"ecl-file-2021311273-link-label-text
+        ecl-file-2021311273-title ecl-file-2021311273-lang ecl-file-2021311273-meta\"><span
+        class=\"ecl-link__label\" id=\"ecl-file-2021311273-link-label\"><span id=\"ecl-file-2021311273-link-label-text\">Download</span><span
+        class=\"ecl-file__meta\" id=\"ecl-file-2021311273-meta\"> (HTML)</span></span><span
+        class=\"wt-icon-phosphor--download-simple ecl-icon ecl-icon--fluid ecl-link__icon
+        ecl-icon-phosphor--download-simple\" aria-hidden=\"true\"></span></a></div></footer></article></div>\n
+        \   \n  \n\n\n  \n<div class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-1356054479\"><article
+        class=\"ecl-file__container\"><div class=\"ecl-file__info\"><div class=\"ecl-file__icon-box\"><span
+        class=\"wt-icon-phosphor--file ecl-icon ecl-icon--l ecl-file__icon ecl-icon-phosphor--file\"
+        aria-hidden=\"true\"></span></div><div class=\"ecl-file__content\"><div class=\"ecl-file__title\"
+        id=\"ecl-file-1356054479-title\">Commission Decision on Crude Oil Supply Costs
+        and the Consumer Prices of Petroleum Products (1999/566/EC)</div><div class=\"ecl-file__primary-meta\"><div
+        class=\"ecl-file__primary-meta-item\">14 August 1999</div></div></div></div><footer
+        class=\"ecl-file__footer\"><span class=\"ecl-file__language ecl-file__language--no-toggle\"
+        id=\"ecl-file-1356054479-lang\">English</span><div class=\"ecl-file__action\"><a
+        href=\"/document/download/03e803a4-8ac7-4801-b9a4-11ade2bf0f7e_en\" class=\"ecl-link
+        ecl-link--standalone ecl-link--brand ecl-link--icon ecl-file__download\" data-untranslated-label=\"Commission
         Decision on Crude Oil Supply Costs and the Consumer Prices of Petroleum Products
-        (1999/280/EC)</div></div></div><div class=\"ecl-file__footer\"><div class=\"ecl-file__language\"
-        id=\"ecl-file-38806307-lang\">English</div><div class=\"ecl-file__meta\" id=\"ecl-file-38806307-meta\">(HTML)</div><div
-        class=\"ecl-file__action\"><a href=\"/document/download/4bcf27d9-66f1-4fc6-8589-90052816699a_en\"
-        class=\"ecl-link ecl-link--standalone ecl-link--icon ecl-file__download\"
-        data-untranslated-label=\"Council Decision on Crude Oil Supply Costs and the
-        Consumer Prices of Petroleum Products (1999/280/EC)\" id=\"ecl-file-38806307-link\"
-        aria-labelledby=\"ecl-file-38806307-link-label ecl-file-38806307-title ecl-file-38806307-lang
-        ecl-file-38806307-meta\"><span class=\"ecl-link__label\" id=\"ecl-file-38806307-link-label\">Download</span><span
-        class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-link__icon ecl-icon--download\"
-        aria-hidden=\"true\"></span></a></div></div></div>\n  </div>\n\n  </div>\n\n</article>\n\n
-        \ </div>\n\n                \n              </div>\n            </div>\n                  </div>\n
-        \     </div>\n      <div class=\"ecl-row\">\n        <div class=\"ecl-col-s-12\">\n
-        \         \n          \n        </div>\n      </div>\n    </div>\n  </main>\n\n
-        \       <div id=\"block-ewcms-theme-pagefeedbackform\">\n  \n    \n      <script
-        type=\"application/json\">{\"service\":\"dff\",\"id\":\"9d97l5vU_dff_v2\",\"lang\":\"en\"}</script>\n\n
-        \ </div>\n  \n  \n\n  \n  \n  \n\n  \n    \n\n\n    \n    \n  <footer\n  class=\"ecl-site-footer\"\n
-        \  data-logo-area-label-en=\"Home&#x20;-&#x20;European&#x20;Commission\"\n><div
+        (1999/566/EC)\" id=\"ecl-file-1356054479-link\" aria-labelledby=\"ecl-file-1356054479-link-label-text
+        ecl-file-1356054479-title ecl-file-1356054479-lang ecl-file-1356054479-meta\"><span
+        class=\"ecl-link__label\" id=\"ecl-file-1356054479-link-label\"><span id=\"ecl-file-1356054479-link-label-text\">Download</span><span
+        class=\"ecl-file__meta\" id=\"ecl-file-1356054479-meta\"> (HTML)</span></span><span
+        class=\"wt-icon-phosphor--download-simple ecl-icon ecl-icon--fluid ecl-link__icon
+        ecl-icon-phosphor--download-simple\" aria-hidden=\"true\"></span></a></div></footer></article></div>\n
+        \   \n  \n\n\n  \n<div class=\"ecl-file\" data-ecl-file=\"\" id=\"ecl-file-33170407\"><article
+        class=\"ecl-file__container\"><div class=\"ecl-file__info\"><div class=\"ecl-file__icon-box\"><span
+        class=\"wt-icon-phosphor--file ecl-icon ecl-icon--l ecl-file__icon ecl-icon-phosphor--file\"
+        aria-hidden=\"true\"></span></div><div class=\"ecl-file__content\"><div class=\"ecl-file__title\"
+        id=\"ecl-file-33170407-title\">Council Decision on Crude Oil Supply Costs
+        and the Consumer Prices of Petroleum Products (1999/280/EC)</div><div class=\"ecl-file__primary-meta\"><div
+        class=\"ecl-file__primary-meta-item\">28 April 1999</div></div></div></div><footer
+        class=\"ecl-file__footer\"><span class=\"ecl-file__language ecl-file__language--no-toggle\"
+        id=\"ecl-file-33170407-lang\">English</span><div class=\"ecl-file__action\"><a
+        href=\"/document/download/4bcf27d9-66f1-4fc6-8589-90052816699a_en\" class=\"ecl-link
+        ecl-link--standalone ecl-link--brand ecl-link--icon ecl-file__download\" data-untranslated-label=\"Council
+        Decision on Crude Oil Supply Costs and the Consumer Prices of Petroleum Products
+        (1999/280/EC)\" id=\"ecl-file-33170407-link\" aria-labelledby=\"ecl-file-33170407-link-label-text
+        ecl-file-33170407-title ecl-file-33170407-lang ecl-file-33170407-meta\"><span
+        class=\"ecl-link__label\" id=\"ecl-file-33170407-link-label\"><span id=\"ecl-file-33170407-link-label-text\">Download</span><span
+        class=\"ecl-file__meta\" id=\"ecl-file-33170407-meta\"> (HTML)</span></span><span
+        class=\"wt-icon-phosphor--download-simple ecl-icon ecl-icon--fluid ecl-link__icon
+        ecl-icon-phosphor--download-simple\" aria-hidden=\"true\"></span></a></div></footer></article></div>\n
+        \ </div>\n\n  </div>\n\n</article>\n\n  </div>\n\n                \n              </div>\n
+        \           </div>\n                  </div>\n      </div>\n      <div class=\"ecl-row\">\n
+        \       <div class=\"ecl-col-s-12\">\n          \n          \n        </div>\n
+        \     </div>\n    </div>\n  </main>\n\n        <div id=\"block-ewcms-theme-pagefeedbackform\">\n
+        \ \n    \n      <script type=\"application/json\">{\r\n  \"service\": \"dff\",\r\n
+        \ \"id\": \"N1Xzk9bV_dff_v3\"\r\n}</script>\n\n  </div>\n  \n  \n\n  \n  \n
+        \ \n\n  \n    \n\n\n    \n    \n  <footer\n  class=\"ecl-site-footer\"\n   data-logo-area-label-en=\"Home&#x20;-&#x20;European&#x20;Commission\"\n><div
         class=\"ecl-site-footer__main\"><div class=\"ecl-container ecl-site-footer__container\"><div
         class=\"ecl-site-footer__row ecl-site-footer__row--specific\"><div \n  class=\"ecl-site-footer__section
         ecl-site-footer__section--site-info\"\n  \n><div class=\"ecl-site-footer__title\"><a\n
         \ href=\"https://energy.ec.europa.eu/index_en\"\n  class=\"ecl-link ecl-link--inverted
-        ecl-link--icon ecl-site-footer__title-link\"\n  \n><span \n      class=\"ecl-link__label\">Energy</span><span
+        ecl-link--icon ecl-site-footer__title-link\"\n  \n><span\n      class=\"ecl-link__label\">Energy</span><span
         \n  class=\"wt-icon--arrow-left wt-icon--inverted ecl-icon ecl-icon--xs ecl-icon--flip-horizontal
         ecl-link__icon ecl-icon--arrow-left\"\n  aria-hidden=\"true\"\n  ></span></a></div><div
         class=\"ecl-site-footer__description\">This site is managed by:<br />Directorate-General
@@ -843,46 +935,46 @@ http_interactions:
         ecl-social-media-follow__link\"\n   data-section-label-untranslated=\"Follow&#x20;us\"
         data-footer-link-label=\"X\"\n><span \n  class=\"wt-icon-networks--x wt-icon--inverted
         ecl-icon ecl-icon--s ecl-link__icon ecl-social-media-follow__icon ecl-icon-networks--x\"\n
-        \ aria-hidden=\"true\"\n  ></span><span \n      class=\"ecl-link__label\">X</span></a></li><li
+        \ aria-hidden=\"true\"\n  ></span><span\n      class=\"ecl-link__label\">X</span></a></li><li
         class=\"ecl-social-media-follow__item\"><a\n  href=\"https://www.linkedin.com/showcase/eu-energy/\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-link--inverted ecl-link--icon
         ecl-social-media-follow__link\"\n   data-section-label-untranslated=\"Follow&#x20;us\"
         data-footer-link-label=\"LinkedIn\"\n><span \n  class=\"wt-icon-networks--linkedin
         wt-icon--inverted ecl-icon ecl-icon--s ecl-link__icon ecl-social-media-follow__icon
-        ecl-icon-networks--linkedin\"\n  aria-hidden=\"true\"\n  ></span><span \n
-        \     class=\"ecl-link__label\">LinkedIn</span></a></li><li class=\"ecl-social-media-follow__item\"><a\n
-        \ href=\"https://www.youtube.com/@EUEnergy\"\n  class=\"ecl-link ecl-link--standalone
-        ecl-link--inverted ecl-link--icon ecl-social-media-follow__link\"\n   data-section-label-untranslated=\"Follow&#x20;us\"
+        ecl-icon-networks--linkedin\"\n  aria-hidden=\"true\"\n  ></span><span\n      class=\"ecl-link__label\">LinkedIn</span></a></li><li
+        class=\"ecl-social-media-follow__item\"><a\n  href=\"https://www.youtube.com/@EUEnergy\"\n
+        \ class=\"ecl-link ecl-link--standalone ecl-link--inverted ecl-link--icon
+        ecl-social-media-follow__link\"\n   data-section-label-untranslated=\"Follow&#x20;us\"
         data-footer-link-label=\"Youtube\"\n><span \n  class=\"wt-icon-networks--youtube
         wt-icon--inverted ecl-icon ecl-icon--s ecl-link__icon ecl-social-media-follow__icon
-        ecl-icon-networks--youtube\"\n  aria-hidden=\"true\"\n  ></span><span \n      class=\"ecl-link__label\">Youtube</span></a></li><li
+        ecl-icon-networks--youtube\"\n  aria-hidden=\"true\"\n  ></span><span\n      class=\"ecl-link__label\">Youtube</span></a></li><li
         class=\"ecl-social-media-follow__item\"><a\n  href=\"https://energy.ec.europa.eu/newsletters_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-link--inverted ecl-social-media-follow__link\"\n
         \  data-section-label-untranslated=\"Follow&#x20;us\" data-footer-link-label=\"DG&#x20;Energy&#x20;newsletters\"\n>DG
         Energy newsletters</a></li></ul></div></div><div class=\"ecl-site-footer__section
         ecl-site-footer__section--links\"><div class=\"ecl-site-footer__row\"><div
         \n  class=\"ecl-site-footer__section ecl-site-footer__section--contact\"\n
-        \ \n><div class=\"ecl-site-footer__title\">\n    Contact us  </div><ul class=\"ecl-site-footer__list\"><li
+        \ \n><div class=\"ecl-site-footer__title\">\n    Contact us  </div><div class=\"ecl-site-footer__list\"><div
         class=\"ecl-site-footer__list-item\"><a\n  href=\"https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/energy_en#contact\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-link--inverted ecl-site-footer__link\"\n
-        \  data-section-label-untranslated=\"Contact&#x20;us\" data-footer-link-label=\"Contact\"\n>Contact</a></li></ul></div><div
+        \  data-section-label-untranslated=\"Contact&#x20;us\" data-footer-link-label=\"Contact\"\n>Contact</a></div></div></div><div
         \n  class=\"ecl-site-footer__section ecl-site-footer__section--about\"\n  \n><div
-        class=\"ecl-site-footer__title\">\n    About us  </div><ul class=\"ecl-site-footer__list\"><li
+        class=\"ecl-site-footer__title\">\n    About us  </div><div class=\"ecl-site-footer__list\"><div
         class=\"ecl-site-footer__list-item\"><a\n  href=\"https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/energy_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-link--inverted ecl-site-footer__link\"\n
         \  data-section-label-untranslated=\"About&#x20;us\" data-footer-link-label=\"Directorate-General&#x20;for&#x20;Energy\"\n>Directorate-General
-        for Energy</a></li></ul></div></div><div class=\"ecl-site-footer__row\"><div
+        for Energy</a></div></div></div></div><div class=\"ecl-site-footer__row\"><div
         \n  class=\"ecl-site-footer__section ecl-site-footer__section--related\"\n
-        \ \n><div class=\"ecl-site-footer__title\">\n    Related links  </div><ul
-        class=\"ecl-site-footer__list\"><li class=\"ecl-site-footer__list-item\"><a\n
+        \ \n><div class=\"ecl-site-footer__title\">\n    Related links  </div><div
+        class=\"ecl-site-footer__list\"><div class=\"ecl-site-footer__list-item\"><a\n
         \ href=\"https://commission.europa.eu/about-european-commission/departments-and-executive-agencies/energy_en#related-links\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-link--inverted ecl-site-footer__link\"\n
         \  data-section-label-untranslated=\"Related&#x20;links\" data-footer-link-label=\"Energy&#x20;policy&#x20;related&#x20;web&#x20;sites&#x20;\"\n>Energy
-        policy related web sites </a></li></ul></div></div></div></div><div class=\"ecl-site-footer__row
+        policy related web sites </a></div></div></div></div></div></div><div class=\"ecl-site-footer__row
         ecl-site-footer__row--common\"><div \n  class=\"ecl-site-footer__section ecl-site-footer__section--common\"\n
         \ \n><a\n  href=\"https://commission.europa.eu/index_en\"\n  class=\"ecl-link
         ecl-link--standalone ecl-link--inverted ecl-site-footer__logo-link\"\n  \n><picture\n
-        \ class=\"ecl-picture ecl-site-footer__picture\"\n  \n><img \n              class=\"ecl-site-footer__logo-image\"\n
+        \ class=\"ecl-picture ecl-site-footer__picture\"\n><img\n              class=\"ecl-site-footer__logo-image\"\n
         \             src=\"/themes/contrib/oe_theme/dist/ec/images/logo/negative/logo-ec--en.svg\"\n
         \             alt=\"European Commission logo\"\n          ></picture></a><div
         class=\"ecl-site-footer__extra-links-container\"><div\n  class=\"ecl-social-media-follow
@@ -894,44 +986,41 @@ http_interactions:
         ecl-social-media-follow__link ecl-link--icon-only\"\n   data-section-label-untranslated=\"social_media_common_links\"
         data-footer-link-label=\"Mastodon\"\n><span \n  class=\"wt-icon-networks--mastodon
         wt-icon--inverted ecl-icon ecl-icon--s ecl-link__icon ecl-social-media-follow__icon
-        ecl-icon-networks--mastodon\"\n  aria-hidden=\"true\"\n  ></span><span \n
-        \     class=\"ecl-link__label\">Mastodon</span></a></li><li class=\"ecl-social-media-follow__item\"><a\n
-        \ href=\"http://www.linkedin.com/company/european-commission\"\n  class=\"ecl-link
-        ecl-link--standalone ecl-link--inverted ecl-link--icon ecl-social-media-follow__link
-        ecl-link--icon-only\"\n   data-section-label-untranslated=\"social_media_common_links\"
+        ecl-icon-networks--mastodon\"\n  aria-hidden=\"true\"\n  ></span><span\n      class=\"ecl-link__label\">Mastodon</span></a></li><li
+        class=\"ecl-social-media-follow__item\"><a\n  href=\"http://www.linkedin.com/company/european-commission\"\n
+        \ class=\"ecl-link ecl-link--standalone ecl-link--inverted ecl-link--icon
+        ecl-social-media-follow__link ecl-link--icon-only\"\n   data-section-label-untranslated=\"social_media_common_links\"
         data-footer-link-label=\"LinkedIn\"\n><span \n  class=\"wt-icon-networks--linkedin
         wt-icon--inverted ecl-icon ecl-icon--s ecl-link__icon ecl-social-media-follow__icon
-        ecl-icon-networks--linkedin\"\n  aria-hidden=\"true\"\n  ></span><span \n
-        \     class=\"ecl-link__label\">LinkedIn</span></a></li><li class=\"ecl-social-media-follow__item\"><a\n
-        \ href=\"https://bsky.app/profile/ec.europa.eu\"\n  class=\"ecl-link ecl-link--standalone
-        ecl-link--inverted ecl-link--icon ecl-social-media-follow__link ecl-link--icon-only\"\n
-        \  data-section-label-untranslated=\"social_media_common_links\" data-footer-link-label=\"Bluesky\"\n><span
-        \n  class=\"wt-icon-networks--bluesky wt-icon--inverted ecl-icon ecl-icon--s
-        ecl-link__icon ecl-social-media-follow__icon ecl-icon-networks--bluesky\"\n
-        \ aria-hidden=\"true\"\n  ></span><span \n      class=\"ecl-link__label\">Bluesky</span></a></li><li
+        ecl-icon-networks--linkedin\"\n  aria-hidden=\"true\"\n  ></span><span\n      class=\"ecl-link__label\">LinkedIn</span></a></li><li
+        class=\"ecl-social-media-follow__item\"><a\n  href=\"https://bsky.app/profile/ec.europa.eu\"\n
+        \ class=\"ecl-link ecl-link--standalone ecl-link--inverted ecl-link--icon
+        ecl-social-media-follow__link ecl-link--icon-only\"\n   data-section-label-untranslated=\"social_media_common_links\"
+        data-footer-link-label=\"Bluesky\"\n><span \n  class=\"wt-icon-networks--bluesky
+        wt-icon--inverted ecl-icon ecl-icon--s ecl-link__icon ecl-social-media-follow__icon
+        ecl-icon-networks--bluesky\"\n  aria-hidden=\"true\"\n  ></span><span\n      class=\"ecl-link__label\">Bluesky</span></a></li><li
         class=\"ecl-social-media-follow__item\"><a\n  href=\"https://www.facebook.com/EuropeanCommission\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-link--inverted ecl-link--icon
         ecl-social-media-follow__link ecl-link--icon-only\"\n   data-section-label-untranslated=\"social_media_common_links\"
         data-footer-link-label=\"Facebook\"\n><span \n  class=\"wt-icon-networks--facebook
         wt-icon--inverted ecl-icon ecl-icon--s ecl-link__icon ecl-social-media-follow__icon
-        ecl-icon-networks--facebook\"\n  aria-hidden=\"true\"\n  ></span><span \n
-        \     class=\"ecl-link__label\">Facebook</span></a></li><li class=\"ecl-social-media-follow__item\"><a\n
-        \ href=\"https://www.youtube.com/user/eutube\"\n  class=\"ecl-link ecl-link--standalone
-        ecl-link--inverted ecl-link--icon ecl-social-media-follow__link ecl-link--icon-only\"\n
-        \  data-section-label-untranslated=\"social_media_common_links\" data-footer-link-label=\"Youtube\"\n><span
-        \n  class=\"wt-icon-networks--youtube wt-icon--inverted ecl-icon ecl-icon--s
-        ecl-link__icon ecl-social-media-follow__icon ecl-icon-networks--youtube\"\n
-        \ aria-hidden=\"true\"\n  ></span><span \n      class=\"ecl-link__label\">Youtube</span></a></li><li
+        ecl-icon-networks--facebook\"\n  aria-hidden=\"true\"\n  ></span><span\n      class=\"ecl-link__label\">Facebook</span></a></li><li
+        class=\"ecl-social-media-follow__item\"><a\n  href=\"https://www.youtube.com/user/eutube\"\n
+        \ class=\"ecl-link ecl-link--standalone ecl-link--inverted ecl-link--icon
+        ecl-social-media-follow__link ecl-link--icon-only\"\n   data-section-label-untranslated=\"social_media_common_links\"
+        data-footer-link-label=\"Youtube\"\n><span \n  class=\"wt-icon-networks--youtube
+        wt-icon--inverted ecl-icon ecl-icon--s ecl-link__icon ecl-social-media-follow__icon
+        ecl-icon-networks--youtube\"\n  aria-hidden=\"true\"\n  ></span><span\n      class=\"ecl-link__label\">Youtube</span></a></li><li
         class=\"ecl-social-media-follow__item\"><a\n  href=\"https://european-union.europa.eu/contact-eu/social-media-channels_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-link--inverted ecl-link--icon
         ecl-social-media-follow__link ecl-link--icon-only\"\n   data-section-label-untranslated=\"social_media_common_links\"
         data-footer-link-label=\"Other\"\n><span \n  class=\"wt-icon-networks--chain
         wt-icon--inverted ecl-icon ecl-icon--s ecl-link__icon ecl-social-media-follow__icon
-        ecl-icon-networks--chain\"\n  aria-hidden=\"true\"\n  ></span><span \n      class=\"ecl-link__label\">Other</span></a></li></ul></div><ul
-        class=\"ecl-site-footer__list ecl-site-footer__list--inline\"><li class=\"ecl-site-footer__list-item\"><a\n
+        ecl-icon-networks--chain\"\n  aria-hidden=\"true\"\n  ></span><span\n      class=\"ecl-link__label\">Other</span></a></li></ul></div><div
+        class=\"ecl-site-footer__list ecl-site-footer__list--inline\"><div class=\"ecl-site-footer__list-item\"><a\n
         \ href=\"https://commission.europa.eu/about/contact_en\"\n  class=\"ecl-link
         ecl-link--standalone ecl-link--inverted ecl-site-footer__link\"\n   data-section-label-untranslated=\"extra_links\"
-        data-footer-link-label=\"Contact&#x20;us\"\n>Contact us</a></li></ul></div><ul
+        data-footer-link-label=\"Contact&#x20;us\"\n>Contact us</a></div></div></div><ul
         class=\"ecl-site-footer__list ecl-site-footer__list--inline\"><li class=\"ecl-site-footer__list-item\"><a\n
         \ href=\"https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-link--inverted ecl-site-footer__link\"\n
@@ -952,7 +1041,7 @@ http_interactions:
         notice</a></li><li class=\"ecl-site-footer__list-item\"><a\n  href=\"/accessibility-statement_en\"\n
         \ class=\"ecl-link ecl-link--standalone ecl-link--inverted ecl-site-footer__link\"\n
         \  data-is-accessibility-link=\"true\"\n>Accessibility</a></li></ul></div></div></div></div></footer>\n\n\n
-        \ \n  </div>\n\n    <script type=\"application/json\">{\"utility\":\"piwik\",\"siteID\":\"5cd2315c-dfe3-46df-97ad-1edca607e2fd\",\"sitePath\":[\"energy.ec.europa.eu\"],\"instance\":\"ec\",\"dimensions\":[{\"id\":3,\"value\":\"Page\"},{\"id\":4,\"value\":\"database\"},{\"id\":5,\"value\":\"Directorate-General-for-Energy\"},{\"id\":6,\"value\":\"Weekly
+        \ \n  </div>\n\n    <script type=\"application/json\">{\"utility\":\"analytics\",\"siteID\":\"5cd2315c-dfe3-46df-97ad-1edca607e2fd\",\"sitePath\":[\"energy.ec.europa.eu\"],\"instance\":\"ec\",\"dimensions\":[{\"id\":3,\"value\":\"Page\"},{\"id\":4,\"value\":\"database\"},{\"id\":5,\"value\":\"Directorate-General-for-Energy\"},{\"id\":6,\"value\":\"Weekly
         Oil Bulletin\"},{\"id\":7,\"value\":\"36202d89-0112-4567-ab3b-ccc63e207ef1\"},{\"id\":8,\"value\":\"EC
         - STANDARDISED\"},{\"id\":9,\"value\":\"industrial-policy\"},{\"id\":10,\"value\":\"Default
         landing page\"},{\"id\":12,\"value\":\"65\"},{\"id\":30,\"value\":\"4q25lm-node-4206\"}]}</script>\n<script
@@ -1150,9 +1239,9 @@ http_interactions:
         \\u0446\\u0435 \\u043f\\u043e\\u0432\\u0456\\u0434\\u043e\\u043c\\u043b\\u0435\\u043d\\u043d\\u044f\",\"zh-hans\":\"\\u5173\\u95ed\\u6b64\\u4fe1\\u606f\"}}}},\"ewcms_theme\":{\"defaultLanguagePageTitle\":\"Weekly
         Oil Bulletin\"},\"ajaxTrustedUrl\":{\"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM\":true},\"user\":{\"uid\":0,\"permissionsHash\":\"6f35384c51b327de968218f0fc0e334d04b0f60143c64832543603258ab82e0f\"}}</script>\n<script
         src=\"/core/assets/vendor/jquery/jquery.min.js?v=4.0.0\"></script>\n<script
-        src=\"/sites/default/files/js/js_bVwDnv6AZktf3mmbckpwHhrOYyd0HZ7vVhmy8bAc1Fo.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=ewcms_theme&amp;include=eJyVjUESgzAIRS9k65EYGpnIDAGHkFh7-lprFy67g_ffB1pTqTCb88s0UKCQthFTcCcIR5aBDqU0CRbW3FDGE2GaWQ9Nq2Cw6V8yqIHsf85SzFRopAS1eaftSo8ZFWULTvWSsS6YCRQ75-9dp2IdZTD61Z9Bvpeh9vyhKz3CTOo4eVtQ7r_9Vgt6iOFE_gYx9HHH\"></script>\n<script
+        src=\"/sites/default/files/js/js_LXIKIw4Ju5MCn-723l3YwJANY9Rp56QWrB2NTGUdw9A.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=ewcms_theme&amp;include=eJyVjUESgzAIRS9k65EYGpnIDAGHkFh7-lprFy67g_ffB1pTqTCb88s0UKCQthFTcCcIR5aBDqU0CRbW3FDGE2GaWQ9Nq2Cw6V8yqIHsf85SzFRopAS1eaftSo8ZFWULTvWSsS6YCRQ75-9dp2IdZTD61Z9Bvpeh9vyhKz3CTOo4eVtQ7r_9Vgt6iOFE_gYx9HHH\"></script>\n<script
         src=\"https://ec.europa.eu/wel/surveys/wr_survey01/wr_survey.js\" defer></script>\n<script
-        src=\"/sites/default/files/js/js_UX_tnU7Xy1I2nSFvBynaTmNst-0p3prR1Vk7riDofy4.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=ewcms_theme&amp;include=eJyVjUESgzAIRS9k65EYGpnIDAGHkFh7-lprFy67g_ffB1pTqTCb88s0UKCQthFTcCcIR5aBDqU0CRbW3FDGE2GaWQ9Nq2Cw6V8yqIHsf85SzFRopAS1eaftSo8ZFWULTvWSsS6YCRQ75-9dp2IdZTD61Z9Bvpeh9vyhKz3CTOo4eVtQ7r_9Vgt6iOFE_gYx9HHH\"></script>\n<script
-        src=\"https://webtools.europa.eu/load.js\" defer></script>\n\n  </body>\n</html>\n"
-  recorded_at: Wed, 23 Sep 2026 04:44:31 GMT
-recorded_with: VCR 6.4.0
+        src=\"/sites/default/files/js/js_gmFTck-KwZ8Rwdgm3U4_mpYI61L0mQ6uzwKy8A5UXSI.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=ewcms_theme&amp;include=eJyVjUESgzAIRS9k65EYGpnIDAGHkFh7-lprFy67g_ffB1pTqTCb88s0UKCQthFTcCcIR5aBDqU0CRbW3FDGE2GaWQ9Nq2Cw6V8yqIHsf85SzFRopAS1eaftSo8ZFWULTvWSsS6YCRQ75-9dp2IdZTD61Z9Bvpeh9vyhKz3CTOo4eVtQ7r_9Vgt6iOFE_gYx9HHH\"></script>\n<script
+        src=\"https://webtools.europa.eu/load.js?theme=ec\" defer></script>\n\n  </body>\n</html>\n"
+  recorded_at: Mon, 07 Dec 2026 12:02:54 GMT
+recorded_with: VCR 6.4.1
