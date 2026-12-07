@@ -38,20 +38,19 @@ Energy-Charts reports no CO2 intensity, so the collector calculates it for Germa
 
 Each source has a page with the details of its values: the [EU Weekly Oil Bulletin](lib/providers/oil_bulletin/README.md), [Eurostat](lib/providers/eurostat/README.md) and [Energy-Charts](lib/providers/energy_charts/README.md).
 
-SOLECTRUS v1.4 uses the prices of petrol, diesel, LPG, heating oil and natural gas. The uses of the electricity values are planned. Each source is off until you switch it on, see [Configuration](#configuration). If you switch on a source later, the collector writes its history from the time where your data begins.
+SOLECTRUS uses the prices of petrol, diesel, LPG, heating oil and natural gas. From v1.5, which is in beta now, SOLECTRUS also uses the day-ahead price. The uses of the other electricity values are planned. Each source is off until you switch it on, see [Configuration](#configuration). If you switch on a source later, the collector writes its history from the time where your data begins.
 
 ## Usage
 
 ### With HELIOS
 
-[HELIOS](https://github.com/solectrus/helios) adds the collector to a SOLECTRUS installation when all of these conditions are true:
+[HELIOS](https://github.com/solectrus/helios) adds the collector to a SOLECTRUS installation if the country is a member state of the European Union. HELIOS switches on only the sources that the dashboard needs:
 
-- The dashboard runs on the development channel.
-- A car has a sensor for its odometer, or the heat pump has a sensor for the generated heat.
-- The country is a member state of the European Union.
-- The currency is the euro.
+- `ENABLE_PUBLIC_GRID` for each installation with SOLECTRUS v1.5, because the dashboard shows the day-ahead price. SOLECTRUS v1.5 is in beta now and runs on the development channel. Denmark, Italy and Sweden have more than one bidding zone, and Cyprus and Malta have none at Energy-Charts. In these countries, HELIOS leaves this source off.
+- `ENABLE_FUEL` if the currency is the euro, and a car has a sensor for its odometer or the heat pump has a sensor for the generated heat.
+- `ENABLE_GAS` if the currency is the euro and the heat pump has a sensor for the generated heat.
 
-HELIOS switches on only the sources that the dashboard needs: `ENABLE_FUEL` always, `ENABLE_GAS` for the heat pump. After HELIOS adds the collector, start it once in HELIOS.
+After HELIOS adds the collector, start it once in HELIOS.
 
 ### Without HELIOS
 
@@ -92,7 +91,7 @@ docker compose up
 | `ENABLE_PUBLIC_GRID` | `false` | `true` reads the electricity values from Energy-Charts          |
 | `BIDDING_ZONE`       |         | Only for Denmark, Italy, Norway and Sweden, see below           |
 
-At least one source must be on. Otherwise, the collector stops with an error. Switch on only the sources whose values SOLECTRUS uses. Each source that is on downloads data on its schedule, and Energy-Charts does so every hour. For SOLECTRUS v1.4, this is `ENABLE_FUEL`, and `ENABLE_GAS` for the comparison with a gas heating.
+At least one source must be on. Otherwise, the collector stops with an error. Switch on only the sources whose values SOLECTRUS uses. Each source that is on downloads data on its schedule, and Energy-Charts does so every hour. SOLECTRUS uses `ENABLE_FUEL`, `ENABLE_GAS` for the comparison with a gas heating, and `ENABLE_PUBLIC_GRID` from v1.5.
 
 The collector needs no other settings. If `ENABLE_PUBLIC_GRID` is `true`, it finds the bidding zone of the electricity price from `COUNTRY`. Denmark, Italy, Norway and Sweden have more than one zone, so set `BIDDING_ZONE` there, for example to `SE3`. The [page of Energy-Charts](lib/providers/energy_charts/README.md#configuration) tells how to find your zone.
 
