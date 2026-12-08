@@ -96,12 +96,13 @@ describe Providers::OilBulletin::FuelPriceSeries do
     end
 
     describe 'error handling' do
+      # A wait above Http::RATE_LIMIT_MAX_WAIT is not waited out
       it 'reports the rate limit with the time to wait' do
-        stub_request(:get, /energy\.ec\.europa\.eu/).to_return(status: 429, headers: { 'Retry-After' => '30' })
+        stub_request(:get, /energy\.ec\.europa\.eu/).to_return(status: 429, headers: { 'Retry-After' => '120' })
 
         capture_output do
           expect { fuel_price_series.records }
-            .to raise_error(Providers::FetchError, /rate limit reached, retry after 30 seconds/)
+            .to raise_error(Providers::FetchError, /rate limit reached, retry after 120 seconds/)
         end
       end
 

@@ -94,13 +94,14 @@ describe Providers::EnergyCharts::PriceSeries do
         expect { price_series.records }.to raise_error(Providers::FetchError, /500/)
       end
 
+      # A wait above Http::RATE_LIMIT_MAX_WAIT is not waited out
       it 'reports the rate limit with the time to wait' do
         stub_request(:get, /api\.energy-charts\.info/)
-          .to_return(status: 429, headers: { 'Retry-After' => '30' })
+          .to_return(status: 429, headers: { 'Retry-After' => '120' })
 
         expect do
           price_series.records
-        end.to raise_error(Providers::FetchError, /rate limit reached, retry after 30 seconds/)
+        end.to raise_error(Providers::FetchError, /rate limit reached, retry after 120 seconds/)
       end
 
       # A 503 is maintenance or overload, not the rate limit of the user

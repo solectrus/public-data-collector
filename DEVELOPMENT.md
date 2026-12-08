@@ -23,6 +23,8 @@ A read writes points that exist already again. They get the same value, so a rep
 
 A read fails when the source does not answer, answers with an error code, or sends data that the provider cannot read. It also fails when the write to InfluxDB fails. The failed provider tries again after one interval, and after each further failure, the wait doubles. A weekly provider also tries again at its weekday and hour. A source that fails for good, for example because it does not know the country, therefore costs few downloads.
 
+A source can answer 429 when a client sends too many requests, and name the seconds to wait in the `Retry-After` header. If the wait is 60 seconds or less, the collector waits and sends the request again, up to 3 attempts in total. A history therefore keeps the years that it read before. If the wait is longer or unknown, the read fails as described above.
+
 ## History
 
 InfluxDB keeps a bucket in blocks of one week, which are called shards, and every shard uses memory and open files. A fuel price from 2005 in a bucket whose data begins in 2020 would add about 800 shards that hold nothing else. The collector therefore writes the history only from the time where the other data in the bucket begins.
