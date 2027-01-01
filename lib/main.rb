@@ -16,7 +16,7 @@ puts 'Public-data collector for SOLECTRUS, ' \
        "Version #{AppVersion.current || '<unknown>'}, " \
        "built at #{ENV.fetch('BUILDTIME', '<unknown>')}"
 puts 'https://github.com/solectrus/public-data-collector'
-puts 'Copyright (c) 2026 Georg Ledermann, released under the MIT License'
+puts 'Copyright (c) 2026-2027 Georg Ledermann, released under the MIT License'
 puts "\n"
 
 begin

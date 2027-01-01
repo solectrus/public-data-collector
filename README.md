@@ -117,4 +117,4 @@ The history of the electricity values is large. If `ENABLE_PUBLIC_GRID` is `true
 
 ## License
 
-Copyright (c) 2026 Georg Ledermann, released under the MIT License
+Copyright (c) 2026-2027 Georg Ledermann, released under the MIT License
